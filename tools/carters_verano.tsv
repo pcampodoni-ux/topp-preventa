@@ -13,7 +13,7 @@ code	cat	gen	nombre	usd	talles	img	fijo	marca
 3V604910	Remeras	Nene	"Remera ""Los Angeles"" Roja"	5.99	4|5|6|7|8|10	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwe4fa36a1/productimages/3V604910.jpg	27900	oshkosh
 3V983010	Remeras	Nene	Remera Animales Estampada Marrón y Crudo	5.99	4|5|6|7|8|10|12|14	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw47fd774e/productimages/3V983010.jpg	27900	oshkosh
 3W059710	Remeras	Nena	"Remera ""Osh Kosh B"" Crudo"	5.99	4|5|6-6X|7|8|10|12|14	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw364584df/productimages/3W059710.jpg	27900	oshkosh
-3V392810	Remeras	Unisex	Remera Estampada Amarilla	5.99	5|6|10	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw4edaee69/productimages/3V392810.jpg	27900	oshkosh
+3V392810	Remeras	Unisex	Remera Estampada Amarilla	5.99	5|6	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw4edaee69/productimages/3V392810.jpg	27900	oshkosh
 3V459710	Remeras	Nena	Remera Estampada Azul (modelo 2)	3.49	4-5|6-7|8|10-12|14	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwd503ed09/productimages/3V459710.jpg	19900	carters
 3V456510	Remeras	Nena	"Remera ""Cherry Chic"" Cerezas Rosa"	3.49	4-5|6-7|8|10-12	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw6f7bb00e/productimages/3V456510.jpg	19900	carters
 3V296310	Remeras	Nene	"Remera ""Big Sandwich Club"" Crudo"	3.49	4-5|6-7|8|10-12	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwb3b0a1cc/productimages/3V296310.jpg	19900	carters
@@ -37,7 +37,7 @@ code	cat	gen	nombre	usd	talles	img	fijo	marca
 1U789310	Vestidos	Nena	Vestido Rosa	10.99	12M|18M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwd41dcb39/productimages/1U789310.jpg	41900	carters
 1V257310	Vestidos	Nena	Vestido Algodón Orgánico	10.99	NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwb1486cf8/productimages/1V257310.jpg	41900	carters
 1V240310	Packs de Bodies	Nena	Pack 5 Bodies Rosa y Verde	10	PRE|NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw3a920def/productimages/1V240310.jpg	59900	carters
-1W119010	Packs de Bodies	Nena	Pack 5 Bodies Manga Corta Floral	10	PRE|NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw9124e951/productimages/1W119010.jpg	59900	carters
+1W119010	Packs de Bodies	Nena	Pack 5 Bodies Manga Corta Floral	10	PRE|NB|3M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw9124e951/productimages/1W119010.jpg	59900	carters
 1V240710	Packs de Bodies	Nena	Pack 5 Bodies	10	PRE|NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwb8d0c6c1/productimages/1V240710.jpg	59900	carters
 1W118810	Packs de Bodies	Nene	Pack 5 Bodies Manga Corta	10	PRE|NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw138a4162/productimages/1W118810.jpg	59900	carters
 1V242410	Packs de Bodies	Unisex	Pack 5 Bodies (modelo 2)	10	PRE|NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw07606bb0/productimages/1V242410.jpg	59900	carters
@@ -63,12 +63,10 @@ code	cat	gen	nombre	usd	talles	img	fijo	marca
 1T006810	Packs de Bodies	Unisex	Pack 5 Bodies Manga Corta Rayado Crudo	13.99	18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwc4a4e867/productimages/1T006810.jpg	59900	carters
 1T010410	Packs de Bodies	Nena	Pack 5 Bodies Manga Corta Animales (modelo 2)	15.99	PRE|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw5d03e33e/productimages/1T010410.jpg	59900	carters
 1Q807910	Packs de Bodies	Unisex	Pack 3 Bodies Algodón Orgánico	16	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw5b23bb24/productimages/1Q807910.jpg	54900	carters
-1K439810	Packs de Bodies	Unisex	Pack 3 Bodies Morley Algodón Orgánico	16	6M|12M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwb658f5d6/productimages/1K439810.jpg	54900	carters
 1Q808210	Packs de Bodies	Unisex	Pack 3 Bodies Morley Algodón Orgánico (modelo 2)	16	NB|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwd70c7bb8/productimages/1Q808210.jpg	54900	carters
 1Q808010	Packs de Bodies	Unisex	Pack 3 Bodies Algodón Orgánico (modelo 2)	16	6M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwe52a5cc9/productimages/1Q808010.jpg	54900	carters
 1V431610	Shorts	Nena	Short Rosa	3.49	NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw4e23422f/productimages/1V431610.jpg	22900	carters
 1V432210	Shorts	Nena	Short Rosa (modelo 2)	3.49	NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwb2ebf343/productimages/1V432210.jpg	22900	carters
-1V492410	Shorts	Unisex	Short Gris	3.49	NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw94163e81/productimages/1V492410.jpg	22900	carters
 1V432410	Shorts	Unisex	Short Crudo	3.49	NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw1dda6b12/productimages/1V432410.jpg	22900	carters
 1V492810	Shorts	Nene	Short Azul	3.49	NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw7a2881ef/productimages/1V492810.jpg	22900	carters
 1L936110	Shorts	Nena	Short Rosa y Azul Marino	4.99	NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw93e0790d/productimages/1L936110.jpg	24900	carters
@@ -93,7 +91,6 @@ code	cat	gen	nombre	usd	talles	img	fijo	marca
 6V944610	Remeras	Nene	Remera Dinosaurios Estampada Verde	3.99	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwf018272d/productimages/6V944610.jpg	19900	carters
 2U962510	Remeras	Nene	"Remera ""Big Bro"" Crudo"	3.99	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw5f1757f7/productimages/2U962510.jpg	19900	carters
 2V022510	Remeras	Nena	"Remera ""Lil Sis"" Crudo"	3.99	4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwab670c12/productimages/2V022510.jpg	19900	carters
-1U669910	Remeras	Unisex	Remera Rayada Roja y Blanca (modelo 2)	3.49	18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw95c6e3d9/productimages/1U669910.jpg	19900	carters
 6V948010	Remeras	Nene	Remera Azul	3.99	12M|18M|24M|2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw690f6833/productimages/6V948010.jpg	19900	carters
 1Q479010	Remeras	Unisex	Remera	3.99	PRE|NB|3M|6M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw806748f9/productimages/1Q479010.jpg	19900	carters
 1Q480510	Remeras	Unisex	Remera (modelo 2)	3.99	PRE|NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw78537b20/productimages/1Q480510.jpg	19900	carters
@@ -121,7 +118,7 @@ DWTBSW2608	Mallas	Nene	Malla Verde	7.49	2T|3T|4T|5T	https://www.carters.com/on/d
 6U974610	Mallas	Nene	Malla Rayada Rosa y Naranja	13.99	12M|18M|2T|3T|4T|5T|6	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw4e8a637a/productimages/6U974610_FIG2.jpg	39900	carters
 6U991410	Mallas	Nena	Malla Naranja (modelo 2)	13.99	12M|18M|2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwfd34462e/productimages/6U991410_FIG1.jpg	39900	carters
 6U975310	Mallas	Nena	Malla Rosa	13.99	12M|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw21ae39d9/productimages/6U975310_FIG1.jpg	39900	carters
-6U974810	Mallas	Nene	Malla Estampada Azul	13.99	12M|3T|4T|5T|6	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw8ab65bf4/productimages/6U974810_FIG1.jpg	39900	carters
+6U974810	Mallas	Nene	Malla Estampada Azul	13.99	12M|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw8ab65bf4/productimages/6U974810_FIG1.jpg	39900	carters
 6V093910	Mallas	Nene	Malla Estampada Crudo	13.99	12M|4T|5T|6	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw03cbd678/productimages/6V093910_FIG1.jpg	39900	carters
 6V084510	Mallas	Nena	Malla Amarilla (modelo 2)	13.99	12M|18M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwededcd44/productimages/6V084510_FIG1.jpg	39900	carters
 1W722410	Mallas	Nena	Malla Rayada Corazones Azul (modelo 2)	14	3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw05f55d95/productimages/1W722410.jpg	39900	carters
@@ -144,7 +141,6 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 2U681610	Shorts	Nene	Short de Jean Dark Wash (modelo 2)	7.49	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwcb57bfb7/productimages/2U681610.jpg	27900	oshkosh
 2U725610	Shorts	Nena	Short Bordado Crudo	7.49	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw4c700d6d/productimages/2U725610.jpg	27900	oshkosh
 2V023010	Shorts	Nene	Short Taupe	7.49	4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw504f7593/productimages/2V023010.jpg	27900	oshkosh
-2V396010	Shorts	Nena	Short Azul y Crudo (modelo 2)	7.49	2T|3T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw39887ab4/productimages/2V396010.jpg	27900	oshkosh
 2V405710	Shorts	Nena	Short Azul Marino (modelo 2)	7.99	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwbd1d391a/productimages/2V405710.jpg	27900	oshkosh
 2V405310	Shorts	Nena	Short Caqui (modelo 4)	8.49	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw4840be6b/productimages/2V405310.jpg	27900	oshkosh
 2U725510	Shorts	Nena	Short de Jean Bordado Light Wash	8.99	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw6fa90c2f/productimages/2U725510.jpg	27900	oshkosh
@@ -153,7 +149,7 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 1U533610	Vestidos	Nena	Vestido de Jean Dark Wash	16	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw35921b47/productimages/1U533610.jpg	44900	oshkosh
 1V924010	Vestidos	Nena	Vestido Manga Corta de Tul Light Wash	16.8	3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw5febcc49/productimages/1V924010.jpg	44900	oshkosh
 1V923810	Vestidos	Nena	Vestido Manga Corta Crudo	16.8	3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw139279c2/productimages/1V923810.jpg	44900	oshkosh
-1V923910	Vestidos	Nena	Vestido Manga Corta de Jean Dark Wash	16.8	3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwbe0678a4/productimages/1V923910.jpg	44900	oshkosh
+1V923910	Vestidos	Nena	Vestido Manga Corta de Jean Dark Wash	16.8	3M|6M|12M|18M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwbe0678a4/productimages/1V923910.jpg	44900	oshkosh
 6V917310	Remeras	Nena	Remera Crudo (modelo 2)	3.99	12M|18M|24M|2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwb143b780/productimages/6V917310.jpg	19900	oshkosh
 6V955510	Remeras	Nene	Remera Estampada Roja	7.49	12M|18M|2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw62fab5b1/productimages/6V955510.jpg	29900	oshkosh
 6V954510	Remeras	Nene	Remera Osito Estampada Azul	7.49	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwc623cb94/productimages/6V954510.jpg	29900	oshkosh
@@ -210,15 +206,14 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 3U630710	Shorts	Nene	Short Rayado Negro (modelo 2)	8.49	4|5|6	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwff251d8f/productimages/3U630710.jpg	27900	oshkosh
 3U611110	Mallas	Nene	Malla Rayada Azul	5.99	4|5|6	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw8634c28e/productimages/3U611110.jpg	31900	carters
 3U611810	Mallas	Nene	Malla Azul Marino	5.99	4|5|6	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw0d834d30/productimages/3U611810.jpg	31900	carters
-3U611410	Mallas	Nene	Malla Coral	5.99	4|5	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwa4339957/productimages/3U611410.jpg	31900	carters
-3U611310	Mallas	Nene	Malla Rayada Verde y Azul	7.49	4|5|6	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwa6583783/productimages/3U611310.jpg	34900	carters
+3U611310	Mallas	Nene	Malla Rayada Verde y Azul	7.49	4|5	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwa6583783/productimages/3U611310.jpg	34900	carters
 3V042710	Mallas	Nene	Malla Verde (modelo 2)	7.49	4|5	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw8b2e9671/productimages/3V042710.jpg	34900	carters
 3V377410	Mallas	Nene	Malla Negra	7.99	4|5	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw4440b0a4/productimages/3V377410.jpg	35900	carters
 3W734010	Mallas	Nene	Malla Rayada Azul y Blanca	12	4|5|6|7|8|10|12|14	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw5c751095/productimages/3W734010.jpg	39900	carters
 3W733910	Mallas	Nene	Malla Verde (modelo 3)	12	4|5|6|7|8|10|12|14	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwb4dc15a4/productimages/3W733910.jpg	39900	carters
 3V043510	Mallas	Nena	Malla Lila y Azul	12.99	4|5	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw8429fc3c/productimages/3V043510.jpg	39900	carters
 3V044710	Mallas	Nena	"Malla ""Summer Vibes"" Verde y Azul"	12.99	4|5	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw1e5b3b04/productimages/3V044710.jpg	39900	carters
-3V461810	Mallas	Nene	Malla (modelo 4)	13.99	6|7|8	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw6dfde1ac/productimages/3V461810.jpg	39900	carters
+3V461810	Mallas	Nene	Malla (modelo 4)	13.99	6|7	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw6dfde1ac/productimages/3V461810.jpg	39900	carters
 3W762310	Mallas	Nene	Malla Gris	14	4|5|6|7|8|10|12|14	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw884b3614/productimages/3W762310.jpg	39900	carters
 3W762410	Mallas	Nene	Malla Gris y Roja	14	4|5|6|7|8|10|12|14	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwd4c00a3d/productimages/3W762410.jpg	39900	carters
 3U575410	Mallas	Nene	Malla	6.49	4|5	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwbf8474ae/productimages/3U575410.jpg	32900	oshkosh
@@ -247,7 +242,6 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 1U601410	Pantalones	Nena	Pantalón Morley Crudo	4.49	NB|3M|6M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw3ec935eb/productimages/1U601410.jpg	29900	carters
 1U602210	Pantalones	Nena	Pantalón Morley Azul Marino	4.99	NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw405956d7/productimages/1U602210.jpg	30900	carters
 1U744410	Pantalones	Nena	Pantalón Morley Azul	4.99	NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw91d1b406/productimages/1U744410.jpg	30900	carters
-6W637810	Pantalones	Nena	Calza Morley Coral (modelo 2)	4	2T|3T|4T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw6f3b333e/productimages/6W637810.jpg	28900	carters
 2V622510	Pantalones	Nena	Calza Manzanas Rosa	4	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwb4405589/productimages/2V622510.jpg	28900	carters
 2R778510	Pantalones	Nena	Calza Negra	4	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwaf92c1ce/productimages/2R778510.jpg	28900	carters
 2R778610	Pantalones	Nena	Calza Azul Marino	4	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwe2f2c7ef/productimages/2R778610.jpg	28900	carters
@@ -350,10 +344,10 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 1W117210	Packs de Bodies	Nene	Pack 4 Bodies Manga Larga Invierno	10	NB|3M|6M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw12284cbb/productimages/1W117210.jpg	59900	carters
 1W118110	Packs de Bodies	Nena	Pack 4 Bodies Manga Larga Perrito	10	PRE|NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwc2dd2e3e/productimages/1W118110.jpg	59900	carters
 1V386610	Packs de Bodies	Nena	Pack 4 Bodies Manga Larga Floral Gris y Lila	10	PRE|NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw019a5274/productimages/1V386610.jpg	59900	carters
-1W117810	Packs de Bodies	Unisex	Pack 4 Bodies Manga Larga Rayado	10	PRE|NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwfaef22ab/productimages/1W117810.jpg	59900	carters
-1W117010	Packs de Bodies	Nena	Pack 4 Bodies Manga Larga Floral	10	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwf9eb4d8d/productimages/1W117010.jpg	59900	carters
-1V418410	Packs de Bodies	Nena	Pack 4 Bodies Manga Larga Floral Azul	10	PRE|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwb07184da/productimages/1V418410.jpg	59900	carters
-1V526810	Packs de Bodies	Nene	Pack 4 Bodies Manga Larga Animales Azul y Gris	10	PRE|6M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwa9a2ebf5/productimages/1V526810.jpg	59900	carters
+1W117810	Packs de Bodies	Unisex	Pack 4 Bodies Manga Larga Rayado	10	PRE|NB|3M|6M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwfaef22ab/productimages/1W117810.jpg	59900	carters
+1W117010	Packs de Bodies	Nena	Pack 4 Bodies Manga Larga Floral	10	PRE|NB	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwf9eb4d8d/productimages/1W117010.jpg	59900	carters
+1V418410	Packs de Bodies	Nena	Pack 4 Bodies Manga Larga Floral Azul	10	PRE|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwb07184da/productimages/1V418410.jpg	59900	carters
+1V526810	Packs de Bodies	Nene	Pack 4 Bodies Manga Larga Animales Azul y Gris	10	PRE|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwa9a2ebf5/productimages/1V526810.jpg	59900	carters
 1V375010	Pijamas	Nene	Pijama Dinosaurios Verde	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwf639d40d/productimages/1V375010.jpg	29900	carters
 1W137210	Pijamas	Unisex	Pijama Rayado Rojo	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw056ae646/productimages/1W137210.jpg	32900	carters
 2W139110	Pijamas	Nene	Pijama Camiones Azul	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwf18f33d3/productimages/2W139110.jpg	38900	carters
@@ -375,29 +369,27 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 1W139910	Pijamas	Nena	Pijama Unicornios Rosa	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw3ebc43dc/productimages/1W139910.jpg	32900	carters
 1W294510	Pijamas	Nena	Pijama Crudo (modelo 9)	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwdf990979/productimages/1W294510.jpg	32900	carters
 1W140010	Pijamas	Nena	Pijama Crudo (modelo 10)	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwc4cdbd2f/productimages/1W140010.jpg	32900	carters
-1W113410	Pijamas de Polar	Unisex	Pijama de Polar Invierno Gris	8	PRE|NB	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw121fb4d8/productimages/1W113410.jpg	35900	carters
 1W148810	Pijamas	Unisex	Pijama Marrón	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwdbc5e059/productimages/1W148810.jpg	32900	carters
 1W148910	Pijamas	Nene	Pijama Osito Azul Marino (modelo 3)	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwaca42ddc/productimages/1W148910.jpg	32900	carters
 2W584510	Pijamas de Polar	Nene	Pijama de Polar Espacio Negro	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw273ea06b/productimages/2W584510.jpg	35900	carters
 2W584710	Pijamas de Polar	Nena	Pijama de Polar Corazones Verde	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwf28f65f6/productimages/2W584710.jpg	35900	carters
 1W112310	Pijamas de Polar	Nene	Pijama de Polar Rayado Gris	7	PRE|NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwb3a7392e/productimages/1W112310.jpg	35900	carters
-1W140110	Pijamas	Nena	Pijama Dinosaurios Lila (modelo 2)	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw335b94c9/productimages/1W140110.jpg	32900	carters
+1W140110	Pijamas	Nena	Pijama Dinosaurios Lila (modelo 2)	8	18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw335b94c9/productimages/1W140110.jpg	32900	carters
 1W139610	Pijamas	Nene	Pijama Perrito Gris	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw7d082942/productimages/1W139610.jpg	32900	carters
 2W584810	Pijamas de Polar	Nena	Pijama de Polar Mariposas Rosa	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dweca99260/productimages/2W584810.jpg	35900	carters
 1W584910	Pijamas de Polar	Nena	Pijama de Polar Unicornios Crudo (modelo 2)	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw1df8213f/productimages/1W584910.jpg	35900	carters
 1W584710	Pijamas de Polar	Nena	Pijama de Polar Corazones Verde (modelo 2)	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw7a0139a0/productimages/1W584710.jpg	35900	carters
-1V716210	Pijamas	Nena	Pijama Mariposas Crudo	7	PRE|NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw0ef1dea2/productimages/1V716210.jpg	29900	carters
 2W159310	Pijamas	Nena	Pijama Floral	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw75cf0d2b/productimages/2W159310.jpg	38900	carters
 1W149010	Pijamas	Nene	Pijama Autos Azul	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw2d16f1b5/productimages/1W149010.jpg	32900	carters
 1W140510	Pijamas	Nena	Pijama Rosa (modelo 8)	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwb6e96436/productimages/1W140510.jpg	32900	carters
 2W148810	Pijamas	Unisex	Pijama Beige	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw1d5847e9/productimages/2W148810.jpg	38900	carters
-1W111910	Pijamas	Nena	Pijama Floral Azul Marino	7	PRE|NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw56e0fb52/productimages/1W111910.jpg	29900	carters
-1V244010	Pijamas	Unisex	Pijama Gris (modelo 2)	7	PRE|NB|3M|6M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw5851793b/productimages/1V244010.jpg	29900	carters
+1W111910	Pijamas	Nena	Pijama Floral Azul Marino	7	PRE|NB	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw56e0fb52/productimages/1W111910.jpg	29900	carters
+1V244010	Pijamas	Unisex	Pijama Gris (modelo 2)	7	PRE|NB	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw5851793b/productimages/1V244010.jpg	29900	carters
 2W139310	Pijamas	Nene	Pijama Rayado Azul	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwa679b78e/productimages/2W139310.jpg	38900	carters
 2W139610	Pijamas	Nene	Pijama Perrito Gris (modelo 2)	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw1d0b5ebc/productimages/2W139610.jpg	38900	carters
 1V245810	Pijamas	Nena	Pijama Floral Azul y Crudo	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw461c59e3/productimages/1V245810.jpg	29900	carters
 1W110210	Pijamas	Unisex	Pijama Beige (modelo 2)	7	NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw7f664be3/productimages/1W110210.jpg	29900	carters
-1W114810	Pijamas de Polar	Nena	Pijama de Polar Dinosaurios Crudo	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw87a7f57e/productimages/1W114810.jpg	35900	carters
+1W114810	Pijamas de Polar	Nena	Pijama de Polar Dinosaurios Crudo	7	PRE|NB|3M|6M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw87a7f57e/productimages/1W114810.jpg	35900	carters
 1W648010	Pijamas	Unisex	Pijama Verde	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwae0cc241/productimages/1W648010.jpg	29900	carters
 1W115410	Pijamas de Polar	Nena	Pijama de Polar Invierno Crudo	7	PRE|NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw5ac4002f/productimages/1W115410.jpg	35900	carters
 1V420210	Pijamas	Nena	"Pijama ""Baby Sister"" Crudo"	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw83e62138/productimages/1V420210.jpg	29900	carters
@@ -405,8 +397,8 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 1W113010	Pijamas de Polar	Unisex	Pijama de Polar Gris (modelo 2)	8	PRE|NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwf49fd361/productimages/1W113010.jpg	35900	carters
 1W114210	Pijamas de Polar	Unisex	Pijama de Polar Verde	8	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw64ea0838/productimages/1W114210.jpg	35900	carters
 1V716810	Pijamas	Nene	"Pijama ""Baby Brother"" Azul"	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwba7fb5c3/productimages/1V716810.jpg	29900	carters
-1W114610	Pijamas de Polar	Nena	Pijama de Polar Osito Verde	7	PRE|NB|3M|6M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwa0877f3b/productimages/1W114610.jpg	35900	carters
-1V884610	Pijamas	Unisex	Pijama Invierno Verde (modelo 2)	6	PRE|NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw47449675/productimages/1V884610.jpg	29900	carters
+1W114610	Pijamas de Polar	Nena	Pijama de Polar Osito Verde	7	PRE|NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwa0877f3b/productimages/1W114610.jpg	35900	carters
+1V884610	Pijamas	Unisex	Pijama Invierno Verde (modelo 2)	6	PRE|NB	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw47449675/productimages/1V884610.jpg	29900	carters
 2W140210	Pijamas	Nena	Pijama Rosa	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw84269d62/productimages/2W140210.jpg	38900	carters
 1W112210	Pijamas de Polar	Nene	Pijama de Polar Deportes Azul Marino	8	PRE|NB	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw88576f12/productimages/1W112210.jpg	35900	carters
 2W148910	Pijamas	Nene	Pijama Osito Azul Marino (modelo 4)	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwd81fc6de/productimages/2W148910.jpg	38900	carters
@@ -414,7 +406,7 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 1V707210	Pijamas	Nena	Pijama Floral Rosa y Crudo	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw523e57a4/productimages/1V707210.jpg	29900	carters
 2W140610	Pijamas	Nena	Pijama Unicornios Rosa (modelo 2)	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwdb2625e3/productimages/2W140610.jpg	38900	carters
 1W491210	Pijamas	Unisex	Pijama Navideño Rojo	6	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw55081bdb/productimages/1W491210.jpg	29900	carters
-1W159310	Pijamas	Nena	Pijama Floral (modelo 2)	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwa9b3af51/productimages/1W159310.jpg	32900	carters
+1W159310	Pijamas	Nena	Pijama Floral (modelo 2)	8	18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwa9b3af51/productimages/1W159310.jpg	32900	carters
 2W139710	Pijamas	Nene	Pijama Camiones Azul (modelo 3)	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwfb57dc00/productimages/2W139710.jpg	38900	carters
 1W285210	Pijamas de Polar	Nena	Pijama de Polar Invierno Lila	8	PRE|NB	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwedb6a1db/productimages/1W285210.jpg	35900	carters
 1W704110	Pijamas	Nene	Pijama Crudo y Azul	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwbf61c331/productimages/1W704110.jpg	29900	carters
@@ -426,15 +418,13 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 1W110010	Pijamas	Nene	Pijama Azul Marino	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwad01486d/productimages/1W110010.jpg	29900	carters
 1W110410	Pijamas	Nene	Pijama Térmico Verde	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw6c76a3f8/productimages/1W110410.jpg	29900	carters
 1W114010	Pijamas de Polar	Nena	Pijama de Polar Corazones Rosa	7	NB|3M|6M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw69e0a172/productimages/1W114010.jpg	35900	carters
-1W114410	Pijamas de Polar	Nena	Pijama de Polar Perrito Rosa	8	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw6ccfcf76/productimages/1W114410.jpg	35900	carters
+1W114410	Pijamas de Polar	Nena	Pijama de Polar Perrito Rosa	6.99	PRE|NB|3M|6M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw6ccfcf76/productimages/1W114410.jpg	35900	carters
 1W114110	Pijamas de Polar	Nene	Pijama de Polar Verde (modelo 2)	7	PRE|NB	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw3a8b955e/productimages/1W114110.jpg	35900	carters
-1W113810	Pijamas de Polar	Nena	Pijama de Polar Unicornios Azul	7	NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw20679334/productimages/1W113810.jpg	35900	carters
 2W140710	Pijamas	Nena	Pijama Crudo (modelo 2)	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw5c2d986e/productimages/2W140710.jpg	38900	carters
 1V244810	Pijamas	Nene	Pijama Autos Gris	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw71a0d7cf/productimages/1V244810.jpg	29900	carters
 2W140310	Pijamas	Nena	Pijama Azul (modelo 4)	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwbcb1767b/productimages/2W140310.jpg	38900	carters
 1V374110	Pijamas	Nena	Pijama Frutillas Rosa	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwa26a7ea5/productimages/1V374110.jpg	29900	carters
 3U636210	Pijamas	Nene	Pijama Gris	7.49	4|5	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwea86b3ad/productimages/3U636210.jpg	39900	carters
-3U635010	Pijamas	Nene	Pijama Gris y Azul	7.99	5|6	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw01a21512/productimages/3U635010.jpg	39900	carters
 3W243410	Pijamas de Polar	Unisex	Pijama de Polar Navideño Verde	6	4|5|6|7|8|10|12|14	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw85a60970/productimages/3W243410.jpg	35900	carters
 3W145810	Pijamas de Polar	Unisex	Pijama de Polar Navideño	6	4|5|6|7|8|10|12|14	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw9bb0052e/productimages/3W145810.jpg	35900	carters
 3W145910	Pijamas de Polar	Unisex	"Pijama de Polar ""Feliz Navidad"" Navideño Azul Marino"	6	4|5|6|7|8|10|12|14	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw06df0503/productimages/3W145910.jpg	35900	carters
@@ -460,7 +450,7 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 2W139210	Pijamas	Nene	Pijama Crudo (modelo 12)	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwf5435ecd/productimages/2W139210.jpg	38900	carters
 1W149210	Pijamas	Nena	Pijama Osito Rosa (modelo 3)	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw4ff6bc69/productimages/1W149210.jpg	32900	carters
 1W139510	Pijamas	Unisex	Pijama Dinosaurios Crudo	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwc04fdbcb/productimages/1W139510.jpg	32900	carters
-1W139210	Pijamas	Nene	Pijama Crudo (modelo 13)	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw10b29232/productimages/1W139210.jpg	32900	carters
+1W139210	Pijamas	Nene	Pijama Crudo (modelo 13)	8	18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw10b29232/productimages/1W139210.jpg	32900	carters
 1W149110	Pijamas	Nena	Pijama Floral Crudo (modelo 3)	8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw1783d115/productimages/1W149110.jpg	32900	carters
 1V243710	Pijamas	Nene	Pijama Dinosaurios Verde (modelo 2)	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw7f79da2a/productimages/1V243710.jpg	29900	carters
 1W112510	Pijamas de Polar	Unisex	Pijama de Polar Perrito Crudo	7	PRE|NB	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwb2ff4c29/productimages/1W112510.jpg	35900	carters
@@ -479,9 +469,8 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 2W149210	Pijamas	Nena	Pijama Osito Rosa (modelo 2)	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwca0686f0/productimages/2W149210.jpg	38900	carters
 1V243810	Pijamas	Unisex	Pijama Dinosaurios Crudo (modelo 5)	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw13f789b1/productimages/1V243810.jpg	29900	carters
 1V245410	Pijamas	Nena	Pijama Rosa (modelo 9)	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwf49385aa/productimages/1V245410.jpg	29900	carters
-1W112410	Pijamas de Polar	Nene	"Pijama de Polar ""Baby Brother"" Azul"	8	PRE|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwa185b809/productimages/1W112410.jpg	35900	carters
 1V246210	Pijamas	Nena	Pijama Verde (modelo 2)	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw0995965c/productimages/1V246210.jpg	29900	carters
-1W110710	Pijamas	Nena	Pijama Floral Crudo (modelo 4)	7	PRE|NB|3M|6M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw717baa81/productimages/1W110710.jpg	29900	carters
+1W110710	Pijamas	Nena	Pijama Floral Crudo (modelo 4)	7	PRE|NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw717baa81/productimages/1W110710.jpg	29900	carters
 2W159010	Pijamas	Nene	Pijama Azul Marino (modelo 2)	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw6be5ef58/productimages/2W159010.jpg	38900	carters
 1W114710	Pijamas	Nena	Pijama Azul (modelo 11)	7	PRE|NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwaac87989/productimages/1W114710.jpg	29900	carters
 1V245910	Pijamas	Nena	Pijama Crudo (modelo 14)	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw0998d915/productimages/1V245910.jpg	29900	carters
@@ -509,16 +498,16 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 2W148710	Pijamas	Nene	Pijama Autos Azul (modelo 4)	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwee0b1564/productimages/2W148710.jpg	38900	carters
 1W110610	Pijamas	Nena	Pijama Crudo (modelo 16)	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwdad586bc/productimages/1W110610.jpg	29900	carters
 2W139910	Pijamas	Nena	Pijama Unicornios Rosa (modelo 4)	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwdaa54b5f/productimages/2W139910.jpg	38900	carters
-1V244210	Pijamas	Unisex	Pijama Crudo (modelo 17)	7	PRE|NB|3M|6M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw31026954/productimages/1V244210.jpg	29900	carters
+1V244210	Pijamas	Unisex	Pijama Crudo (modelo 17)	7	PRE|NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw31026954/productimages/1V244210.jpg	29900	carters
 2W140010	Pijamas	Nena	Pijama Crudo (modelo 18)	8	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw8bd711c5/productimages/2W140010.jpg	38900	carters
 1W115210	Pijamas	Nena	Pijama Rosa (modelo 11)	8	PRE|NB	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwc896f8b6/productimages/1W115210.jpg	29900	carters
-1V707410	Pijamas	Nene	Pijama Dinosaurios Azul (modelo 2)	7	PRE|NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwca62d25d/productimages/1V707410.jpg	29900	carters
+1V707410	Pijamas	Nene	Pijama Dinosaurios Azul (modelo 2)	7	PRE|NB|3M|6M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwca62d25d/productimages/1V707410.jpg	29900	carters
 1W144310	Pijamas	Unisex	Pijama Rayado Navideño Rojo	5.49	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwf2e56d44/productimages/1W144310.jpg	32900	carters
 1W144510	Pijamas	Unisex	Pijama Navideño Perrito Verde	5.99	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw4f3bc004/productimages/1W144510.jpg	32900	carters
 1W151210	Pijamas	Unisex	Pijama Navideño Invierno Verde	5.49	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw2677533b/productimages/1W151210.jpg	32900	carters
 2W144310	Pijamas	Unisex	Pijama Rayado Navideño Rojo (modelo 2)	5.49	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwd2ea92dc/productimages/2W144310.jpg	38900	carters
 2W144510	Pijamas	Unisex	Pijama Navideño Perrito Verde (modelo 2)	5.99	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw5cf4e1da/productimages/2W144510.jpg	38900	carters
-2W151210	Pijamas	Unisex	Pijama Rayado Invierno Verde	5.49	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwbae93a56/productimages/2W151210.jpg	38900	carters
+2W151210	Pijamas	Unisex	Pijama Rayado Invierno Verde	5.49	2T|3T|4T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwbae93a56/productimages/2W151210.jpg	38900	carters
 3W143010	Pijamas	Unisex	Pijama Halloween Crudo	7.99	4|5|6|7	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw42e156ea/productimages/3W143010.jpg	39900	carters
 1W142610	Pijamas	Unisex	Pijama Halloween Estampado Crudo	6.49	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw6dea63cd/productimages/1W142610.jpg	32900	carters
 2V634710	Pijamas	Unisex	Pijama Manga Corta Crudo (modelo 2)	6.99	2T|3T|4T|5T	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dw0de14185/productimages/2V634710.jpg	38900	carters
@@ -533,13 +522,11 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 1W662610	Bodies	Nena	"Body ""Love To My Mama"" Crudo"	4	NB|3M|6M|9M|12M|18M|24M	dwcba658e3/productimages/1W662610.jpg	23900	carters
 1W190210	Packs de Bodies	Unisex	Pack 2 Bodies Algodón Orgánico	12.8	NB|3M|6M|9M|12M|18M|24M	dwe83b3e36/productimages/1W190210.jpg	44900	carters
 1U878710	Bodies	Nena	Body Morley Algodón Orgánico	8	NB|3M|6M|9M	dw95f93b01/productimages/1U878710.jpg	29900	carters
-1W167210	Packs de Bodies	Unisex	Pack 2 Bodies Algodón Orgánico (modelo 2)	12.8	12M|18M|24M	dw52156a15/productimages/1W167210.jpg	44900	carters
+1W167210	Packs de Bodies	Unisex	Pack 2 Bodies Algodón Orgánico (modelo 2)	12.8	18M|24M	dw52156a15/productimages/1W167210.jpg	44900	carters
 1W662810	Bodies	Nena	"Body ""Baby Sis"" Rosa"	4	NB|3M|6M|9M|12M|18M|24M	dw42c13b6e/productimages/1W662810.jpg	23900	carters
 1S739110	Bodies	Nena	Body Rosa (modelo 2)	5.6	9M|18M|24M	dw88b4ebc9/productimages/1S739110.jpg	26900	carters
 1U599010	Bodies	Unisex	"Body ""Gameday With Grandpa"" Gris"	2.99	12M|18M|24M	dw34b3cb80/productimages/1U599010.jpg	21900	carters
-1U597910	Bodies	Unisex	"Body ""My Aunt Is So Chill"" Gatito Amarillo"	2.99	18M|24M	dw792369b7/productimages/1U597910.jpg	21900	carters
 1U879110	Bodies	Unisex	"Body ""Little One"" Algodón Orgánico"	5.99	6M|9M	dwd7b0bbe2/productimages/1U879110.jpg	26900	carters
-1U598510	Bodies	Unisex	Body Deportes Estampado Crudo	2.99	18M|24M	dwe6031ada/productimages/1U598510.jpg	21900	carters
 1W136810	Pijamas	Nena	Pijama Rosa (modelo 9)	8	12M|18M|24M	dwebeb426e/productimages/1W136810.jpg	42900	carters
 1W683010	Pijamas	Nena	Pijama Conejito Rosa	8	12M|18M|24M	dw88aa1c3a/productimages/1W683010.jpg	42900	carters
 1W583710	Pijamas	Unisex	Pijama Algodón Orgánico Corazones	12.8	NB|3M|6M|9M	dwb22a7260/productimages/1W583710.jpg	44900	carters
@@ -551,7 +538,7 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 1S959810	Pijamas	Nena	Pijama Blanco y Rosa	11.99	PRE|6M|9M	dwba156310/productimages/1S959810.jpg	42900	carters
 1S959610	Pijamas	Nena	Pijama Rosa y Verde	11.99	PRE|NB|3M|6M|9M	dwbba78381/productimages/1S959610.jpg	42900	carters
 1U344610	Sets 2 Piezas	Nena	Set 3 Piezas Rayado Cerezas Beige y Blanco	11.99	3M|18M|24M	dwd6143e29/productimages/1U344610.jpg	42900	carters
-1V325710	Sets 2 Piezas	Nena	Set 3 Piezas Lila y Crudo	9.99	NB|3M|12M|18M	dw43317f23/productimages/1V325710.jpg	39900	carters
+1V325710	Sets 2 Piezas	Nena	Set 3 Piezas Lila y Crudo	9.99	NB|3M|18M	dw43317f23/productimages/1V325710.jpg	39900	carters
 1V496310	Bodies	Unisex	"Body ""Auntie Camp"" Musculosa Azul y Crudo"	2.99	NB|3M|6M|9M|12M|18M|24M	dw7c94e06b/productimages/1V496310.jpg	21900	carters
 1W664610	Bodies	Nene	"Body ""Dad"" Gris"	4	NB|3M|6M|9M|12M|18M|24M	dw3ba6f5d3/productimages/1W664610.jpg	23900	carters
 1U878910	Bodies	Unisex	Body Morley Algodón Orgánico (modelo 2)	8	NB|3M|6M|9M	dwbf2402c0/productimages/1U878910.jpg	29900	carters
@@ -568,15 +555,14 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 1V462710	Pijamas	Unisex	Pijama Algodón Orgánico (modelo 4)	12.8	6M|9M	dwf1ade591/productimages/1V462710.jpg	44900	carters
 1W135710	Pijamas	Nene	Pijama Azul (modelo 12)	8	12M|18M|24M	dw996d5964/productimages/1W135710.jpg	42900	carters
 1W136210	Pijamas	Nene	Pijama Crudo (modelo 19)	8	12M|18M|24M	dw2049b29d/productimages/1W136210.jpg	42900	carters
-1W111510	Pijamas	Nene	Pijama Camiones Bordó	7	PRE|NB	dwe6df20fd/productimages/1W111510.jpg	39900	carters
 1W135910	Pijamas	Nene	Pijama Camiones Azul (modelo 5)	8	12M|18M|24M	dw8706fca2/productimages/1W135910.jpg	42900	carters
 1U590910	Sets 2 Piezas	Nene	Set 2 Piezas Manga Corta Caqui	9.49	NB|18M|24M	dw2fd8b630/productimages/1U590910.jpg	39900	carters
 1W090410	Sets 2 Piezas	Nene	Set 3 Piezas Verde	12.99	NB|3M|6M|9M|12M|18M|24M	dwdfe478ff/productimages/1W090410.jpg	44900	carters
-1U585410	Sets 2 Piezas	Nene	Set 3 Piezas Manga Corta	11.99	NB|3M|18M|24M	dw5f14e14c/productimages/1U585410.jpg	42900	carters
+1U585410	Sets 2 Piezas	Nene	Set 3 Piezas Manga Corta	11.99	NB|3M|18M	dw5f14e14c/productimages/1U585410.jpg	42900	carters
 6V947810	Remeras	Nene	Remera Deportes Azul	4.49	12M|18M|24M|2T|3T|4T|5T	dw6f00ad60/productimages/6V947810.jpg	24900	carters
 1V688210	Sets 2 Piezas	Nene	Set 3 Piezas Verde (modelo 2)	11.99	NB|3M|9M|12M|18M|24M	dw77a6b772/productimages/1V688210.jpg	42900	carters
 1V496110	Bodies	Nene	"Body ""Little Griller"" Musculosa Coral"	2.99	NB|3M|6M|9M|12M|18M|24M	dw1c9c3e9d/productimages/1V496110.jpg	21900	carters
-1W651710	Sets 2 Piezas	Nene	"Set Body y Pantalón ""It's All Fun And Games"" Deportes Crudo y Azul"	9	NB|3M|6M|9M|12M|18M|24M	dw033d4474/productimages/1W651710.jpg	39900	carters
+1W651710	Sets 2 Piezas	Nene	"Set Body y Pantalón ""It's All Fun And Games"" Deportes Crudo y Azul"	9	NB|3M|6M|9M|12M|18M	dw033d4474/productimages/1W651710.jpg	39900	carters
 1T842410	Pantalones	Nene	Pantalón Jogging Marrón (modelo 2)	10	12M|18M|24M	dw99611b4c/productimages/1T842410.jpg	34900	carters
 2S499210	Pijamas	Nena	Pijama Lila	9.6	2T|3T|4T|5T	dwca71eb85/productimages/2S499210.jpg	44900	carters
 2S499310	Pijamas	Nena	Pijama Blanco	9.6	2T|3T|4T|5T	dw7ddc8389/productimages/2S499310.jpg	44900	carters
@@ -587,7 +573,7 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 2W680210	Pijamas	Nena	Pijama Frutillas Rosa y Blanco (modelo 2)	8	2T|3T|4T|5T	dwe628397a/productimages/2W680210.jpg	42900	carters
 2S494510	Pijamas	Unisex	Pijama (modelo 2)	9.6	2T|3T|4T|5T	dw10f30635/productimages/2S494510.jpg	44900	carters
 2U850110	Remeras	Nena	Remera Floral Rosa (modelo 2)	4.49	2T|3T|4T|5T	dw8feaf648/productimages/2U850110.jpg	24900	carters
-6W814810	Remeras	Nena	Remera Estampada Rosa (modelo 3)	7.5	12M|18M|24M|2T|3T|4T|5T	dw81fa5482/productimages/6W814810.jpg	29900	carters
+6W814810	Remeras	Nena	Remera Estampada Rosa (modelo 3)	7.5	12M|18M|24M|2T|3T|4T	dw81fa5482/productimages/6W814810.jpg	29900	carters
 6W301410	Pantalones	Nena	Pantalón Jogging Rosa	9	12M|18M|4T|5T|6	dw3cf5bee7/productimages/6W301410.jpg	34900	carters
 2W386510	Vestidos	Nena	Vestido Rosa (modelo 2)	12.99	2T|3T|4T|5T	dw6ca25f9e/productimages/2W386510.jpg	44900	carters
 2R778710	Shorts	Nena	Short Negro y Blanco (modelo 2)	8	3T|4T	dw2c4aff02/productimages/2R778710.jpg	27900	carters
@@ -606,7 +592,7 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 6U894510	Shorts	Nena	Short Rosa (modelo 7)	9	12M|18M|2T|3T|4T|5T|6	dw4120efa0/productimages/6U894510_FIG4.jpg	27900	carters
 6U891210	Shorts	Nena	Short Malva	9	12M|18M|2T|3T|4T|5T|6	dwdb37ef91/productimages/6U891210_FIG1.jpg	27900	carters
 6U989210	Shorts	Unisex	Short Estampado	9	12M|18M|2T|3T|4T|5T|6	dwb4715df6/productimages/6U989210_FIG4.jpg	27900	carters
-6V665510	Shorts	Unisex	Short Rayado Azul y Rosa	8	4T|5T|6	dwf5e24073/productimages/6V665510_FIG1.jpg	27900	carters
+6V665510	Shorts	Unisex	Short Rayado Azul y Rosa	8	5T|6	dwf5e24073/productimages/6V665510_FIG1.jpg	27900	carters
 6V669610	Shorts	Unisex	Short Verde Azulado	8	12M|18M|2T|3T|4T|5T|6	dw485cad7a/productimages/6V669610_FIG2.jpg	27900	carters
 6U983410	Shorts	Unisex	Short Marrón	8	12M|18M|2T|3T|4T|5T|6	dw72edbc73/productimages/6U983410_FIG1.jpg	27900	carters
 2S495110	Pijamas	Nene	Pijama Azul (modelo 13)	9.6	2T|3T|4T|5T	dwf12e2180/productimages/2S495110.jpg	44900	carters
@@ -620,7 +606,7 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 6V667110	Shorts	Nene	Short Rayado Azul y Lila	9	4T|5T|6	dw06a3ebf5/productimages/6V667110_FIG1.jpg	27900	carters
 6U983510	Shorts	Unisex	Short Verde Azulado (modelo 2)	8	12M|18M|2T|3T|4T|5T|6	dw7c2440bd/productimages/6U983510_FIG2.jpg	27900	carters
 6V672410	Shorts	Nene	Short Beige	9	12M|18M|2T|3T|4T|5T|6	dw81cc2f8e/productimages/6V672410_FIG1.jpg	27900	carters
-3S508710	Pijamas	Nena	Pijama Rosa (modelo 11)	11.99	4|5|6|8|10|12|14	dw440e947e/productimages/3S508710.jpg	42900	carters
+3S508710	Pijamas	Nena	Pijama Rosa (modelo 11)	11.99	4|5|8|10|12|14	dw440e947e/productimages/3S508710.jpg	42900	carters
 3V459510	Remeras	Nena	Remera Cerezas Estampada Crudo	3.99	4-5|6-7	dwd9a4af70/productimages/3V459510.jpg	23900	carters
 3U979510	Remeras	Nena	Remera Estampada Azul (modelo 3)	3.99	4-5|6-7|8|10-12	dw9445766f/productimages/3U979510.jpg	23900	carters
 3U979610	Remeras	Nena	Remera Estampada Crudo (modelo 2)	4.99	4-5|6-7|8|10-12|14	dw188609e6/productimages/3U979610.jpg	24900	carters
@@ -631,12 +617,11 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 3V973910	Pantalones	Nene	Jean Celeste Claro	11.99	4|5|6|7|8|10|12|14	dw16e79fc4/productimages/3V973910.jpg	34900	carters
 3V352910	Remeras	Nene	Remera Estampada Azul (modelo 4)	4.99	4-5|6-7|8|10-12	dwa6572587/productimages/3V352910.jpg	24900	carters
 3V294710	Remeras	Nene	Remera Espacio Estampada Gris	3.99	4-5|6-7|8|10-12	dwd18ea2f5/productimages/3V294710.jpg	23900	carters
-3V353310	Remeras	Nene	Remera Dinosaurios Estampada Crudo (modelo 2)	4.99	8|10-12	dwd17c5cf7/productimages/3V353310.jpg	24900	carters
 3U549310	Remeras	Unisex	Remera Azul (modelo 5)	3.99	4-5|6-7|8	dw255cea54/productimages/3U549310.jpg	23900	carters
 3U500410	Remeras	Nene	Remera Estampada Verde (modelo 2)	7.49	4|5|12	dw43551e7c/productimages/3U500410.jpg	29900	carters
 3U635510	Pijamas	Nene	Pijama Azul y Gris	8.99	4|5|6	dwf2625611/productimages/3U635510.jpg	39900	carters
 3U549010	Remeras	Unisex	Remera Azul (modelo 6)	4.49	4-5|6-7	dw219b8f13/productimages/3U549010.jpg	24900	carters
-3U549110	Remeras	Unisex	Remera Roja y Blanca	4.49	4-5|6-7|8|10-12	dwee34a7ae/productimages/3U549110.jpg	24900	carters
+3U549110	Remeras	Unisex	Remera Roja y Blanca	4.49	4-5|6-7|8	dwee34a7ae/productimages/3U549110.jpg	24900	carters
 1W770710	Pijamas	Unisex	Pijama Marrón (modelo 2)	8.4	NB|3M|6M|9M	dwac799d60/productimages/1W770710.jpg	42900	carters
 1W923010	Pijamas	Unisex	Pijama Rayado Verde	7	NB|3M|6M	dwec69e967/productimages/1W923010.jpg	39900	carters
 1V253810	Sets 2 Piezas	Nena	Set 3 Piezas Abejitas Amarillo y Crudo	11.6	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwef01ee5e/productimages/1V253810.jpg	54900	carters
@@ -645,7 +630,7 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 1U977310	Sets 2 Piezas	Nena	Set 3 Piezas Vaquitas de San Antonio Rosa y Crudo	11.6	NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwbab39198/productimages/1U977310.jpg	54900	carters
 1W088010	Sets 2 Piezas	Nena	Set 3 Piezas Corazones con Campera con Capucha Rosa	10.8	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/dwec2f9406/productimages/1W088010.jpg	52900	carters
 1W373210	Sets 2 Piezas	Nena	Set Body Manga Larga y Pantalón de Tul Lila	9	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W373210.jpg	39900	carters
-1W095810	Sets 2 Piezas	Nena	Set Body Manga Larga con Moñito y Pantalón Rosa	9	NB|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W095810.jpg	39900	carters
+1W095810	Sets 2 Piezas	Nena	Set Body Manga Larga con Moñito y Pantalón Rosa	9	NB|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W095810.jpg	39900	carters
 1W241010	Sets 2 Piezas	Nena	"Set Body ""Daddy's Little Princess"" y Pantalón de Tul Rosa"	9	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W241010.jpg	39900	carters
 1W095610	Sets 2 Piezas	Nena	"Set Body ""Little Sweethearts Club"" y Pantalón Rosa y Gris"	9	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W095610.jpg	39900	carters
 1W096410	Sets 2 Piezas	Nena	Set Body Manga Larga y Pantalón Rojo	9	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W096410.jpg	39900	carters
@@ -655,13 +640,13 @@ CR08884	Sets 2 Piezas	Nena	Set 2 Piezas Cerezas Azul Marino y Rojo	9	Único	http
 1W284810	Sets 2 Piezas	Nena	Set 3 Piezas Corazones y Flores Verde y Crudo	11.6	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W284810.jpg	54900	carters
 1W372510	Sets 2 Piezas	Nene	Set Body Autitos y Pantalón Marrón y Crudo	9	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W372510.jpg	39900	carters
 1W097610	Sets 2 Piezas	Nene	Set Body Bosque y Pantalón Verde y Crudo	9	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W097610.jpg	39900	carters
-1W626210	Sets 2 Piezas	Nene	"Set Body ""Mama's Little Love"" y Pantalón Rojo y Azul"	9	NB|3M|6M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W626210.jpg	39900	carters
+1W626210	Sets 2 Piezas	Nene	"Set Body ""Mama's Little Love"" y Pantalón Rojo y Azul"	9	NB|3M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W626210.jpg	39900	carters
 1W281910	Sets 2 Piezas	Nene	Set 3 Piezas Perritos Verde y Gris	12.8	NB|3M|6M|9M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W281910.jpg	44900	carters
 1W097710	Sets 2 Piezas	Nene	Set Body Osito y Pantalón Azul y Gris	9	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W097710.jpg	39900	carters
 1V883110	Sets 2 Piezas	Nene	Set Buzo y Pantalón de Algodón Fútbol Americano Azul Marino	8.1	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1V883110.jpg	39900	carters
 1W123410	Sets 2 Piezas	Nene	Set 3 Piezas Leche y Galletitas Azul y Crudo	11.6	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W123410.jpg	42900	carters
 1W123210	Sets 2 Piezas	Nene	Set 3 Piezas Trencito Azul y Crudo	11.6	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W123210.jpg	54900	carters
-1W661210	Sets 2 Piezas	Nene	Set Remera Manga Larga Rayada y Pantalón Marrón, Blanco y Azul	12.8	12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W661210.jpg	44900	carters
+1W661210	Sets 2 Piezas	Nene	Set Remera Manga Larga Rayada y Pantalón Marrón, Blanco y Azul	12.8	18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W661210.jpg	44900	carters
 1W769610	Sets 2 Piezas	Unisex	"Set Body Harry Potter ""Snuggle This Muggle"" y Pantalón Azul"	14	NB|3M|6M|9M|12M|18M|24M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1W769610.jpg	44900	carters
 1V418810	Sets 2 Piezas	Unisex	Set 3 Piezas Ovejita de Toalla Crudo	9.6	NB|3M|6M|9M|12M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1V418810.jpg	39900	carters
 1V418710	Sets 2 Piezas	Unisex	Set 3 Piezas Leoncito de Toalla Amarillo	12.8	NB|3M|6M|9M|12M	https://www.carters.com/on/demandware.static/-/Sites-carters_master_catalog/default/productimages/1V418710.jpg	44900	carters
