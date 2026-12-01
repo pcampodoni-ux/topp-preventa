@@ -207,6 +207,7 @@ header{padding:16px 0 4px}
 .hero .cd{margin:12px 0 2px}.hero .cd div{width:58px;padding:6px 0}.hero .cd span{font-size:21px}
 @media(max-width:560px){.tview{height:222px}.ttag{top:118px;width:98px;left:calc(50% + var(--pw) / 2 - 44px)}.ttag b{font-size:23px}.tcap h2{font-size:23px}.tcap{min-height:88px}}
 @media(prefers-reduced-motion:reduce){.tslide.on .pz{animation:none}.tslide,.tslide.on{transition:none}}
+.dest{padding:18px 0 6px}.dhd{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:10px}.dhd h2{font-size:22px;color:var(--v)}.dhd span{font-size:13px;opacity:.7}.dscroll{position:relative}.drow{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}.drow .dcard{flex:0 0 220px;scroll-snap-align:start}.dcard{background:#fff;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 3px rgba(0,0,0,.05);outline:2px solid var(--v);outline-offset:-2px}.dcard h3{font-size:14.5px;font-weight:600;line-height:1.25;min-height:36px}.darr{position:absolute;top:40%;z-index:2;width:38px;height:38px;border-radius:50%;border:0;background:var(--v);color:#fff;font-size:24px;line-height:1;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.2)}.darr.l{left:-6px}.darr.r{right:-6px}@media(max-width:560px){.drow .dcard{flex-basis:46%}.dcard h3{font-size:13px;min-height:32px}.darr{display:none}}
 </style>
 <!-- Meta Pixel WOWCYK (17/11/2026): PageView + AddToCart (Reservar) + Lead (Confirmar por WhatsApp) -->
 <script>
@@ -217,9 +218,9 @@ fbq('track','PageView');
   function abierto(){try{return ABIERTO&&!CERRADO&&new Date()<CIERRE;}catch(e){return true;}}
   document.addEventListener('click',function(e){
     try{
-      var add=e.target.closest&&e.target.closest('.card .add');
+      var add=e.target.closest&&e.target.closest('.card .add,.dcard .add');
       if(add&&!add.disabled&&abierto()){
-        var c=add.closest('.card');
+        var c=add.closest('.card,.dcard');
         if(c&&c.querySelector('.tl.on')){
           fbq('track','AddToCart',{content_ids:[c.dataset.code],content_name:c.dataset.nom,content_type:'product',value:+c.dataset.precio||0,currency:'ARS'});
         }
@@ -279,6 +280,7 @@ fbq('track','PageView');
   <li><b>4</b>Te avisamos cuando llega</li>
 </ol></div></section>
 
+<section class="dest" id="dest"><div class="wrap"><div class="dhd"><h2>⭐ Destacados</h2><span id="dn"></span></div><div class="dscroll"><button type="button" class="darr l" id="dprev" aria-label="Anterior">‹</button><div class="drow" id="drow"></div><button type="button" class="darr r" id="dnext" aria-label="Siguiente">›</button></div></div></section>
 <div class="sbar" id="sbar"><div class="wrap"><div class="srow"><div class="sbox" id="sbox">🔎<input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Buscá: remera, pijama 2T, malla…" aria-label="Buscar productos"><button type="button" class="x" id="qx" aria-label="Borrar búsqueda">✕</button></div><button type="button" class="fbtn" id="fbtn">⚙ <span>Filtrar</span><b id="fbn"></b></button></div><div class="sinfo" id="sinfo"></div></div></div>
 <div class="wrap"><div class="gtabs" id="gtabs" style="grid-template-columns:repeat(2,1fr)"><button type="button" class="gt on" data-g="c">Carter's</button><button type="button" class="gt" data-g="o">OshKosh</button></div></div>
 <div class="wrap"><div class="cstrip" id="cstrip"></div><div class="factv" id="factv"><span id="factt"></span><button type="button" id="factc">Limpiar filtros</button></div></div>
@@ -299,6 +301,17 @@ fbq('track','PageView');
 <div class="tls"><button class="tl" data-t="NB">NB</button><button class="tl" data-t="3M">3M</button><button class="tl" data-t="6M">6M</button><button class="tl" data-t="9M">9M</button><button class="tl" data-t="12M">12M</button><button class="tl" data-t="18M">18M</button><button class="tl" data-t="24M">24M</button></div>
 <button class="add" disabled>Elegí un talle</button>
 </div></article>
+<article class="card" data-grupo="c" data-marca="carters" data-cat="Sets 2 Piezas" data-edad="Bebés" data-gen="Nena" data-talles="NB|3M|6M|9M|18M|24M" data-code="1V259010" data-nom="Set 3 Piezas 2 Bodies y Pantalón Corazones Rosa y Crudo" data-precio="48900">
+<a class="ph" href="https://www.carters.com/p/x/V_1V259010" target="_blank" rel="noopener"><img loading="lazy" src="https://dw.cartersstorefront.com/dw/image/v2/AAMK_PRD/on/demandware.static/-/Sites-carters_master_catalog/default/dw4b3e46ed/productimages/1V259010.jpg?sw=600" alt="Set 3 Piezas 2 Bodies y Pantalón Corazones Rosa y Crudo" onerror="this.style.opacity=0"></a>
+<div class="bd">
+<span class="tag">Carter's · Sets 2 Piezas · Bebés</span>
+<h3><a class="nm" href="https://www.carters.com/p/x/V_1V259010" target="_blank" rel="noopener">Set 3 Piezas 2 Bodies y Pantalón Corazones Rosa y Crudo</a></h3>
+<div class="pr"><b>$48.900</b></div>
+<p class="lb">Talles bebés<button class="ttl" type="button" data-tt>¿Qué talle?</button></p>
+<div class="tls"><button class="tl" data-t="NB">NB</button><button class="tl" data-t="3M">3M</button><button class="tl" data-t="6M">6M</button><button class="tl" data-t="9M">9M</button><button class="tl" data-t="18M">18M</button><button class="tl" data-t="24M">24M</button></div>
+<button class="add" disabled>Elegí un talle</button>
+</div>
+</article>
 <article class="card" data-grupo="c" data-marca="carters" data-cat="Sets 2 Piezas" data-edad="Bebés" data-gen="Nena" data-talles="NB|3M|6M|9M|12M|18M" data-code="1W639610" data-nom="Set Body y Pantalón Manga Corta Cerezas Rosa y Verde" data-precio="39900">
 <a class="ph" href="https://www.carters.com/p/x/V_1W639610" target="_blank" rel="noopener"><img loading="lazy" src="https://dw.cartersstorefront.com/dw/image/v2/AAMK_PRD/on/demandware.static/-/Sites-carters_master_catalog/default/dw26c6edb9/productimages/1W639610.jpg?sw=600" alt="Set Body y Pantalón Manga Corta Cerezas Rosa y Verde" onerror="this.style.opacity=0"></a>
 <div class="bd">
@@ -8167,6 +8180,36 @@ fbq('track','PageView');
   Consultas: <a href="https://wa.me/5493794235712">3794235712</a>
 </footer>
 
+<script>
+/* 01/12 (Patricio): sector Destacados arriba de todo: Set 3 Piezas Corazones 1V259010 + todos los packs de 4 y 5 bodies.
+   Son copias (clase dcard, no card) para que los filtros, la búsqueda y los contadores sigan contando cada producto una sola vez. */
+(function(){
+  var PRIMERO=['1V259010'];
+  var src=[].slice.call(document.querySelectorAll('#grid .card'));
+  var top=src.filter(function(c){return PRIMERO.indexOf(c.dataset.code)>-1;});
+  var packs=src.filter(function(c){return c.dataset.cat==='Packs de Bodies'&&/^Pack [45] Bodies/.test(c.dataset.nom);})
+               .map(function(c,i){return {c:c,i:i};}).sort(function(a,b){return (a.c.dataset.precio-b.c.dataset.precio)||(a.i-b.i);})
+               .map(function(o){return o.c;});
+  var row=document.getElementById('drow'),lista=top.concat(packs);
+  if(!lista.length){document.getElementById('dest').style.display='none';return;}
+  lista.forEach(function(c){
+    var d=c.cloneNode(true);d.className='dcard';row.appendChild(d);
+    var sel=null,btn=d.querySelector('.add');
+    d.querySelectorAll('.tl').forEach(function(t){t.onclick=function(){
+      d.querySelectorAll('.tl').forEach(function(x){x.classList.remove('on')});t.classList.add('on');sel=t.dataset.t;
+      btn.disabled=false;btn.textContent='Reservar';};});
+    btn.onclick=function(){
+      if(!sel||!ABIERTO||CERRADO||new Date()>=CIERRE){cerrarPedido();return;}
+      cart.push({code:d.dataset.code,nom:d.dataset.nom.replace(/^(GAP|OshKosh|Skip Hop|H&M|Carter's) · /,''),talle:sel,precio:+d.dataset.precio,marca:MARCA_N[d.dataset.marca]||d.dataset.marca||''});
+      btn.textContent='Agregado ✓';btn.classList.add('done');
+      setTimeout(function(){btn.textContent='Reservar';btn.classList.remove('done')},1200);
+      toast(d.dataset.nom+' · Talle '+sel);sync();};
+  });
+  document.getElementById('dn').textContent=lista.length+' productos · deslizá →';
+  var mv=function(s){row.scrollBy({left:s*row.clientWidth*0.9,behavior:'smooth'});};
+  document.getElementById('dprev').onclick=function(){mv(-1)};document.getElementById('dnext').onclick=function(){mv(1)};
+})();
+</script>
 <script>
 /* ===== INTERRUPTOR DEL PEDIDO =====
    false = CERRADO (no se puede comprar, sin importar la fecha)
