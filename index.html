@@ -8341,7 +8341,7 @@ function imgErr(i){var n=+(i.dataset.r||0);if(n>=4){i.style.opacity=0;return;}i.
    false = CERRADO (no se puede comprar, sin importar la fecha)
    true  = ABIERTO hasta la fecha de CIERRE                      */
 var ABIERTO = true;
-var SENA=10000, WA="5493794235712", CIERRE=new Date("2026-12-01T21:00:00-03:00");
+var SENA=10000, WA="5493794235712", CIERRE=new Date("2026-12-01T22:00:00-03:00");
 
 /* ---------- COUNTDOWN ---------- */
 /* Etiqueta de cierre calculada desde CIERRE (15/11: antes decía fijo "CIERRA HOY 21:30") */
@@ -8517,7 +8517,7 @@ document.getElementById('wa').onclick=function(){
   if(!res){document.getElementById('res').focus();return;}
   if(!cart.length)return;
   var cc=calc();
-  var m='*PEDIDO TOPP — NOVIEMBRE 2026*%0A%0A';
+  var m='*PEDIDO TOPP — DICIEMBRE CYBER*%0A%0A';
   m+='*Nombre y apellido:* '+encodeURIComponent(c)+'%0A';
   m+='*Lugar de residencia:* '+encodeURIComponent(res)+'%0A';
   m+='*WhatsApp:* '+t+'%0A%0A';
