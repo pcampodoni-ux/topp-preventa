@@ -35,6 +35,9 @@ PESO = {'Remeras': 70, 'Shorts': 50, 'Bodies': 60, 'Pijamas': 215, 'Vestidos': 1
         'Trajes de baño': 100, 'Buzos': 200, 'Pijamas de Polar': 280, 'Camperas': 400, 'Enteritos': 120, 'Jardineros': 250,
         'Sets 2 Piezas': 150}
 FIJOS = {'3U482410': 19900, '1139368013': 86900, '1314910013': 68900, '1347744002': 68900, '1V259010': 44900, '2W762610': 69900, '2W722810': 69900, '2W734310': 67900, '2W734410': 67900, '1W734510': 67900, '3W723410': 59900, '2W722910': 59900, '1W722710': 59900, '2W765610': 59900, '2W621010': 59900, '1W765310': 59900, '1W622710': 59900, '2T733010': 49900, '2T733110': 49900, '2T111410': 49900, '2T111310': 49900, '2T732510': 49900, '2T734210': 49900, '2W087310': 49900, '2W087110': 49900, '2W086910': 49900, '3T732610': 49900, '3T652510': 49900, '3W087010': 49900, '2T732310': 49900, '3T732410': 47900, '3T734310': 47900, '3T732210': 47900, '3W086710': 47900}   # decisiones de Patricio (21/11, 23/11, 24/11; 1V259010 destacado, 01/12; mallas con remera UV y vestidos de fiesta plumeti y packs de ropa interior con personaje, 01/12)
+# 01/12 (Patricio): packs de ropa interior con personaje al precio más alto que siga siendo atractivo. Forzado: la regla no lo baja
+# (con FIJOS solo, los bóxers de USD 16 volverían al techo de $44.900 porque ahí la regla sí llega al mínimo).
+FORZADOS = {'2T733010': 49900, '2T733110': 49900, '2T111410': 49900, '2T111310': 49900, '2T732510': 49900, '2T734210': 49900, '2W087310': 49900, '2W087110': 49900, '2W086910': 49900, '3T732610': 49900, '3T652510': 49900, '3W087010': 49900, '2T732310': 49900, '3T732410': 47900, '3T734310': 47900, '3T732210': 47900, '3W086710': 47900}
 MIN_USD = 5
 # 25/11 07:59, Patricio: "los packs déjalos como estaban, al igual que los pijamitas: son las cosas que se vendieron".
 # Estas categorías no las toca la regla: quedan al precio publicado (ni bajan ni salen por la regla; sí salen si se agotan).
@@ -91,6 +94,7 @@ def main():
                 r['fijo'] = str(pub[c]); quedan.append(r); inf['igual'] += 1; continue
             nuevo, costo, rol = regla(r['cat'], r['nombre'], float(r['usd']))
             if c in FIJOS and (nuevo is None or nuevo > FIJOS[c]): nuevo = FIJOS[c]
+            if c in FORZADOS: nuevo = FORZADOS[c]
             actual = pub.get(c)
             fila = (marca, c, r['cat'], r['nombre'], r['usd'], actual, nuevo, round((nuevo or 0) - costo), rol)
             if nuevo is None:
