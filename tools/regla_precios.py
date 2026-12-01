@@ -34,7 +34,7 @@ TECHO = {'Remeras': 29900, 'Shorts': 27900, 'Bodies': 29900, 'Pijamas': 39900, '
 PESO = {'Remeras': 70, 'Shorts': 50, 'Bodies': 60, 'Pijamas': 215, 'Vestidos': 120, 'Pantalones': 100, 'Mallas': 100,
         'Trajes de baño': 100, 'Buzos': 200, 'Pijamas de Polar': 280, 'Camperas': 400, 'Enteritos': 120, 'Jardineros': 250,
         'Sets 2 Piezas': 150}
-FIJOS = {'3U482410': 19900, '1139368013': 86900, '1314910013': 68900, '1347744002': 68900}   # decisiones de Patricio (21/11, 23/11, 24/11)
+FIJOS = {'3U482410': 19900, '1139368013': 86900, '1314910013': 68900, '1347744002': 68900, '1V259010': 44900}   # decisiones de Patricio (21/11, 23/11, 24/11; 1V259010 destacado, 01/12)
 MIN_USD = 5
 # 25/11 07:59, Patricio: "los packs déjalos como estaban, al igual que los pijamitas: son las cosas que se vendieron".
 # Estas categorías no las toca la regla: quedan al precio publicado (ni bajan ni salen por la regla; sí salen si se agotan).
