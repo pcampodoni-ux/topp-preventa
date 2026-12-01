@@ -208,6 +208,7 @@ header{padding:16px 0 4px}
 @media(max-width:560px){.tview{height:222px}.ttag{top:118px;width:98px;left:calc(50% + var(--pw) / 2 - 44px)}.ttag b{font-size:23px}.tcap h2{font-size:23px}.tcap{min-height:88px}}
 @media(prefers-reduced-motion:reduce){.tslide.on .pz{animation:none}.tslide,.tslide.on{transition:none}}
 .dest{padding:18px 0 6px}.dhd{display:flex;align-items:baseline;justify-content:space-between;gap:10px;margin-bottom:10px}.dhd h2{font-size:22px;color:var(--v)}.dhd span{font-size:13px;opacity:.7}.dscroll{position:relative}.drow{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 12px;-webkit-overflow-scrolling:touch;scrollbar-width:thin}.drow .dcard{flex:0 0 220px;scroll-snap-align:start}.dcard{background:#fff;border-radius:14px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 3px rgba(0,0,0,.05);outline:2px solid var(--v);outline-offset:-2px}.dcard h3{font-size:14.5px;font-weight:600;line-height:1.25;min-height:36px}.darr{position:absolute;top:40%;z-index:2;width:38px;height:38px;border-radius:50%;border:0;background:var(--v);color:#fff;font-size:24px;line-height:1;cursor:pointer;box-shadow:0 2px 6px rgba(0,0,0,.2)}.darr.l{left:-6px}.darr.r{right:-6px}@media(max-width:560px){.drow .dcard{flex-basis:46%}.dcard h3{font-size:13px;min-height:32px}.darr{display:none}}
+/* 01/12 (Patricio): sin tendedero; el hero queda solo con la cuenta regresiva y Destacados arriba de todo */.hero{padding:0 0 16px}.hero .cdbox{margin-top:0;padding-top:12px;border-top:0}
 </style>
 <!-- Meta Pixel WOWCYK (17/11/2026): PageView + AddToCart (Reservar) + Lead (Confirmar por WhatsApp) -->
 <script>
@@ -254,15 +255,6 @@ function imgErr(i){var n=+(i.dataset.r||0);if(n>=4){i.style.opacity=0;return;}i.
 
 <section class="hero">
   <div class="wrap">
-    <div class="tend" id="tend" aria-roledescription="carrusel" aria-label="Destacados del pedido">
-      <div class="tview" id="tview">
-        <svg class="tcord" viewBox="0 0 1000 40" preserveAspectRatio="none" aria-hidden="true"><path d="M0 6 Q500 34 1000 6" fill="none" stroke="rgba(255,255,255,.75)" stroke-width="2.2"/></svg>
-      </div>
-      <button type="button" class="tarr l" id="tprev" aria-label="Anterior">‹</button>
-      <button type="button" class="tarr r" id="tnext" aria-label="Siguiente">›</button>
-      <div class="tcap" aria-live="polite"><h2 id="ttit"></h2><p id="tsub"></p><button type="button" class="tcta" id="tcta"></button></div>
-      <div class="tnav" id="tnav"></div>
-    </div>
     <div class="cdbox">
     <div class="badge" id="badge">● PEDIDO ABIERTO</div>
     <div class="cd" id="cd">
@@ -275,6 +267,7 @@ function imgErr(i){var n=+(i.dataset.r||0);if(n>=4){i.style.opacity=0;return;}i.
     </div>
   </div>
 </section>
+<section class="dest" id="dest"><div class="wrap"><div class="dhd"><h2>⭐ Destacados</h2><span id="dn"></span></div><div class="dscroll"><button type="button" class="darr l" id="dprev" aria-label="Anterior">‹</button><div class="drow" id="drow"></div><button type="button" class="darr r" id="dnext" aria-label="Siguiente">›</button></div></div></section>
 
 <section class="links"><div class="wrap"><div class="tpp"><h2>🛒 Esta es nuestra tienda <b>POR PEDIDO</b></h2><p>Elegís los productos de esta página, los encargamos especialmente para vos y te llegan en <b>25 a 30 días</b>. Reservás con una seña de $10.000 por producto y el resto lo pagás cuando llega.</p></div><div class="lks"><a class="lk lkw" id="lkgrupo" href="#" target="_blank" rel="noopener" hidden><i>💬</i><span>Unite al grupo de WhatsApp<small>Enterate primero de cada pedido nuevo</small></span></a><a class="lk lks2" href="https://www.wowcyk.com" target="_blank" rel="noopener"><i>🛍️</i><span>¿Lo querés ya? Tienda con stock<small>wowcyk.com · productos listos para entregar</small></span></a></div></div></section>
 
@@ -285,7 +278,6 @@ function imgErr(i){var n=+(i.dataset.r||0);if(n>=4){i.style.opacity=0;return;}i.
   <li><b>4</b>Te avisamos cuando llega</li>
 </ol></div></section>
 
-<section class="dest" id="dest"><div class="wrap"><div class="dhd"><h2>⭐ Destacados</h2><span id="dn"></span></div><div class="dscroll"><button type="button" class="darr l" id="dprev" aria-label="Anterior">‹</button><div class="drow" id="drow"></div><button type="button" class="darr r" id="dnext" aria-label="Siguiente">›</button></div></div></section>
 <div class="sbar" id="sbar"><div class="wrap"><div class="srow"><div class="sbox" id="sbox">🔎<input id="q" type="search" enterkeyhint="search" autocomplete="off" placeholder="Buscá: remera, pijama 2T, malla…" aria-label="Buscar productos"><button type="button" class="x" id="qx" aria-label="Borrar búsqueda">✕</button></div><button type="button" class="fbtn" id="fbtn">⚙ <span>Filtrar</span><b id="fbn"></b></button></div><div class="sinfo" id="sinfo"></div></div></div>
 <div class="wrap"><div class="gtabs" id="gtabs" style="grid-template-columns:repeat(2,1fr)"><button type="button" class="gt on" data-g="c">Carter's</button><button type="button" class="gt" data-g="o">OshKosh</button></div></div>
 <div class="wrap"><div class="cstrip" id="cstrip"></div><div class="factv" id="factv"><span id="factt"></span><button type="button" id="factc">Limpiar filtros</button></div></div>
