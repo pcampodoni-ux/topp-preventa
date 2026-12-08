@@ -191,6 +191,17 @@ for url, p in precios.items():
     prods.append(dict(url=url, nom=nom, cat=p['cat'], precio=precio, img=img, sku=li.get('sku') or st.get('sku') or '',
                       g=g, gen=genero(nom + ' ' + desc), edad=edad(desc + ' ' + nom, [x['f'] for x in tl]), tl=tl))
 
+# fecha de la lista de precios: la escribe el armado completo; el barrido diario la conserva
+AHORA = datetime.now(timezone(timedelta(hours=-3)))
+if SOLO:
+    try:
+        FECHA_LISTA = open(R + 'wowcyk_mayorista_fecha.txt').read().strip()
+    except FileNotFoundError:
+        FECHA_LISTA = '22/11/2026'
+else:
+    FECHA_LISTA = AHORA.strftime('%d/%m/%Y')
+    open(R + 'wowcyk_mayorista_fecha.txt', 'w').write(FECHA_LISTA + '\n')
+
 prods.sort(key=lambda x: (CATS.index(x['cat']) if x['cat'] in CATS else 99, x['nom']))
 for i, p in enumerate(prods):
     p['id'] = i
@@ -358,7 +369,7 @@ page = f"""<!DOCTYPE html>
 
 <footer>
   <b>WOWCYK · Venta mayorista</b><br>
-  Lista de precios del 22/11/2026. Stock actualizado el {datetime.now(timezone(timedelta(hours=-3))).strftime('%d/%m/%Y a las %H:%M')}. Precios por unidad, válidos solo con transferencia; pueden cambiar sin aviso.<br>
+  Lista de precios del {FECHA_LISTA}. Stock actualizado el {AHORA.strftime('%d/%m/%Y a las %H:%M')}. Precios por unidad, válidos solo con transferencia; pueden cambiar sin aviso.<br>
   Consultas: <a href="https://wa.me/5493794235712">3794235712</a>
 </footer>
 
