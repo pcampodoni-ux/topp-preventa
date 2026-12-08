@@ -1,13 +1,12 @@
 name: Relevar WOWCYK
-# Barrido de stock de wowcyk.com 2 veces por día (8:52 y 17:52 hora Argentina) y actualización de
+# Barrido de stock de wowcyk.com 1 vez por día (6:17 hora Argentina; GitHub puede demorarlo unas horas) y actualización de
 # mayorista-stock.html con los talles y unidades disponibles. Los precios no se recalculan acá
 # (salen de tools/wowcyk_mayorista_final.json); los productos nuevos o los que la tienda bajó de precio
 # quedan afuera hasta que Claude los revise con los costos.
 on:
   workflow_dispatch:
   schedule:
-    - cron: '52 11 * * *'
-    - cron: '52 20 * * *'
+    - cron: '17 9 * * *'
   push:
     paths: ['tools/relevar_wowcyk.py', '.github/workflows/relevar-wowcyk.yml']
 permissions:

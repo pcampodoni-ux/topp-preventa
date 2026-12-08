@@ -15,7 +15,7 @@ from datetime import datetime, timedelta, timezone
 
 # --solo-stock: actualiza talles y stock con el último relevamiento sin recalcular precios (no necesita costos).
 # Usa los precios finales de tools/wowcyk_mayorista_final.json (los que ya se publicaron). Lo corre el workflow
-# "Relevar WOWCYK" dos veces por día.
+# "Relevar WOWCYK" una vez por día.
 SOLO = '--solo-stock' in sys.argv
 
 R = 'tools/'

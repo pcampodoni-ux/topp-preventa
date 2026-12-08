@@ -50,15 +50,26 @@ def producto(url):
     if not h:
         return {'url': url, 'error': 'sin respuesta'}
     out = {'url': url}
+    # Desde dic 2026 la página trae JSON-LD de los productos relacionados y no siempre el del propio producto:
+    # solo se toma el bloque Product cuya oferta apunta a esta URL; si no está, se usan las etiquetas og:.
     for m in re.finditer(r'<script type="application/ld\+json"[^>]*>(.*?)</script>', h, re.S):
         try:
             j = json.loads(m.group(1))
         except Exception:  # noqa: BLE001
             continue
-        if isinstance(j, dict) and j.get('@type') == 'Product':
+        of = (j.get('offers') or {}) if isinstance(j, dict) else {}
+        if isinstance(j, dict) and j.get('@type') == 'Product' and isinstance(of, dict) and \
+                (of.get('url') or '').rstrip('/') == url.rstrip('/'):
             out.update(nombre=j.get('name'), img=j.get('image'), sku=j.get('sku'), desc=j.get('description'),
-                       precio=(j.get('offers') or {}).get('price'))
+                       precio=of.get('price'))
             break
+    else:
+        def meta(prop):
+            mm = re.search(r'<meta[^>]+(?:property|name)="' + re.escape(prop) + r'"[^>]+content="([^"]*)"', h)
+            return html.unescape(mm.group(1)).strip() if mm else None
+        img = meta('og:image')
+        out.update(nombre=meta('og:title'), img=img.replace('http://', 'https://', 1) if img else None,
+                   desc=meta('description'), sku=None, precio=None)
     m = re.search(r'data-variants="([^"]*)"', h)
     variantes = []
     if m:
@@ -72,6 +83,10 @@ def producto(url):
     nombres = re.findall(r'<label class="form-label[^"]*" for="variation_\d+">\s*([^<]+?)\s*</label>', h)
     out['opciones_nombres'] = nombres[:3]
     out['variantes'] = variantes
+    if not out.get('sku') and variantes and variantes[0].get('sku'):
+        out['sku'] = str(variantes[0]['sku']).split('-')[0]
+    if not out.get('precio') and variantes:
+        out['precio'] = min((v['precio'] for v in variantes if v.get('precio')), default=None)
     return out
 
 
