@@ -61,10 +61,10 @@ def card(r, marca):
     lbl = groups[0][0] + (TT if (groups[0][2] or grupo == 'z') else '')
     btns = grp(groups[0][1]) + ''.join(f'</div>\n<p class="lb">{lb}</p>\n<div class="tls">{grp(xs)}' for lb, xs, _ in groups[1:])
     art = (f'<article class="card" data-grupo="{grupo}" data-marca="{marca}" data-cat="{r["cat"]}" data-edad="{"|".join(eds)}" data-gen="{r["gen"]}" '
-           f'data-talles="{r["talles"]}" data-code="{r["code"]}" data-nom="{nom}" data-precio="{p}">\n'
+           f'data-talles="{r["talles"]}" data-code="{r["code"]}" data-nom="{nom}" data-precio="{p}"{' data-promo="1"' if r.get('promo') == '1' else ''}>\n'
            f'<a class="ph" href="{url}" target="_blank" rel="noopener"><img loading="lazy" src="{img}" alt="{nom}" onerror="this.style.opacity=0"></a>\n'
            f'<div class="bd">\n<span class="tag">{tag} · {r["cat"]} · {" y ".join(ED_TXT[e] for e in eds)}</span>\n'
-           f'<h3><a class="nm" href="{url}" target="_blank" rel="noopener">{nom}</a></h3>\n<div class="pr"><b>{fmt(p)}</b></div>\n'
+           f'<h3><a class="nm" href="{url}" target="_blank" rel="noopener">{nom}</a></h3>\n<div class="pr"><b>{fmt(p)}</b>{'<span class="pb">🔥 −20% llevando 3</span>' if r.get('promo') == '1' else ''}</div>\n'
            f'<p class="lb">{lbl}</p>\n<div class="tls">{btns}</div>\n<button class="add" disabled>Elegí un talle</button>\n</div></article>')
     # 24/11 (Patricio: "ordenalos siempre de más atractivos y menor precio a menos atractivos"): dentro de cada pestaña,
     # primero las categorías más atractivas (sets y conjuntos, packs de bodies, pijamas…) y en cada una del más barato al más caro.
