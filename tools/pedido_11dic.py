@@ -13,7 +13,7 @@ Salida: tools/pedido11.tsv (code cat gen nombre usd talles img fijo marca promo)
 Precios:
   - Ropa: tools/regla_precios.py (costo real + ganancia por rol, techo por categoría) con COT 1.651. Packs de bodies a precio fijo
     ($54.900 pack de 3, $59.900 packs de 4 y 5) y polares a $35.900, siempre que dejen al menos USD 4; si no, precio de la regla.
-  - No liquidación: el precio se calcula con el costo real con FESTIVE (USD × 0,70); con el 20% off el producto tiene que seguir
+  - No liquidación: el precio se calcula con el costo completo (12/12: antes descontaba FESTIVE, mal); con el 20% off tiene que seguir
     dejando al menos USD 4 tomando el costo con el 30% de FESTIVE (los pedidos de Patricio pasan de USD 75). Si no llega, sin promo.
   - Skip Hop: costo real con peso estimado por tipo + USD 8, redondeado a X.900; sin promo (Carter's no le aplica FESTIVE).
     Entran lo de oferta (hasta USD 20) y las botellas térmicas (hasta USD 25); no los repuestos de sorbetes ni los bolsos de botella.
@@ -82,7 +82,9 @@ for r in rows:
             an = re.sub(r'^(Vaso con Sorbete|Botella)\s*', '', r['nombre'])
             r['nombre'] = ('Botella Térmica con Sorbete ' if re.search(r'Straw', en) else 'Botella Térmica ') + an
         r['fijo'] = str(p); r['promo'] = ''; quedan.append(r); inf['skiphop'] += 1; continue
-    p, c, rol = R.regla(cat, r['nombre'], usd * (FESTIVE if promo else 1), COT)   # no liquidación: costo real con FESTIVE 30%
+    # 12/12 (Patricio): el precio sale SIEMPRE del costo completo (sin el 30% de FESTIVE); el 20% de la promo es aparte,
+    # solo si el cliente lleva 3 productos 🔥. Antes el precio ya descontaba el 30% y la promo sumaba otro 20%.
+    p, c, rol = R.regla(cat, r['nombre'], usd, COT)
     fijo = None
     if cat == 'Packs de Bodies':
         n = R.n_pack(r['nombre'], 5); fijo = 54900 if n == 3 else (59900 if 4 <= n <= 5 else None)
