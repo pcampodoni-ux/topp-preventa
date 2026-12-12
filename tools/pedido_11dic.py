@@ -31,6 +31,9 @@ MIN_USD = 4
 FESTIVE = 0.70       # costo real con FESTIVE 30% (pedido de más de USD 75)
 
 # Como en los pedidos de noviembre: nada de Halloween, Acción de Gracias, Janucá ni disfraces (llegan en enero)
+# 12/12: los 1.403 productos publicados el 11/12 (para "deja todos los productos": no sacar ninguno al corregir precios)
+PUBLICADOS_11DIC = set(open(os.path.join(T, 'pedido11_publicados_11dic.txt')).read().split())
+
 FUERA = re.compile(r'Halloween|Thanksgiving|Hanukkah|Pumpkin|Turkey|Costume', re.I)
 
 raw = json.load(open(sys.argv[1] if len(sys.argv) > 1 else '/tmp/raw11.json'))
@@ -85,6 +88,10 @@ for r in rows:
     # 12/12 (Patricio): el precio sale SIEMPRE del costo completo (sin el 30% de FESTIVE); el 20% de la promo es aparte,
     # solo si el cliente lleva 3 productos 🔥. Antes el precio ya descontaba el 30% y la promo sumaba otro 20%.
     p, c, rol = R.regla(cat, r['nombre'], usd, COT)
+    if p is None and not cl and r['code'] in PUBLICADOS_11DIC:
+        # 12/12 (Patricio): "deja todos los productos". Lo que no es liquidación y con el costo completo no entra en el
+        # techo queda igual, a costo completo + ganancia del rol, sin techo (si no, salían 190 productos).
+        p = x900(c + R.GANANCIA[rol] * COT); inf['no liquidación por encima del techo (12/12)'] += 1
     fijo = None
     if cat == 'Packs de Bodies':
         n = R.n_pack(r['nombre'], 5); fijo = 54900 if n == 3 else (59900 if 4 <= n <= 5 else None)
