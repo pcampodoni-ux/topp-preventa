@@ -270,7 +270,7 @@ function imgErr(i){var n=+(i.dataset.r||0);if(n>=4){i.style.opacity=0;return;}i.
     </div>
   </div>
 </section>
-<div class="promo" id="promo3">🔥 <b>LLEVANDO 3 PRODUCTOS O MÁS: 20% OFF</b> en los marcados con 🔥</div>
+<div class="promo" id="promo3">🔥 <b>LLEVANDO 3 PRODUCTOS CON 🔥: 20% OFF</b> en esos productos</div>
 <section class="dest" id="dest"><div class="wrap"><div class="dhd"><h2>⭐ Destacados</h2><span id="dn"></span></div><div class="dscroll"><button type="button" class="darr l" id="dprev" aria-label="Anterior">‹</button><div class="drow" id="drow"></div><button type="button" class="darr r" id="dnext" aria-label="Siguiente">›</button></div></div></section>
 
 <section class="links"><div class="wrap"><div class="tpp"><h2>🛒 Esta es nuestra tienda <b>POR PEDIDO</b></h2><p>Elegís los productos de esta página, los encargamos especialmente para vos y te llegan en <b>25 a 30 días</b>. Reservás con una seña de $10.000 por producto y el resto lo pagás cuando llega.</p></div><div class="lks"><a class="lk lkw" id="lkgrupo" href="#" target="_blank" rel="noopener" hidden><i>💬</i><span>Unite al grupo de WhatsApp<small>Enterate primero de cada pedido nuevo</small></span></a><a class="lk lks2" href="https://www.wowcyk.com" target="_blank" rel="noopener"><i>🛍️</i><span>¿Lo querés ya? Tienda con stock<small>wowcyk.com · productos listos para entregar</small></span></a></div></div></section>
@@ -14661,9 +14661,11 @@ document.querySelectorAll('.card').forEach(function(c){
 });
 /* 15/11: la marca viaja en el pedido de WhatsApp */
 var MARCA_N={carters:"Carter's",oshkosh:'OshKosh',hm:'H&M',gapfactory:'GAP Factory',skiphop:'Skip Hop'};
-/* 11/12 (Patricio): llevando 3 productos o más, 20% off en los productos con 🔥 (no liquidación: Carter's le hace el descuento FESTIVE) */
+/* 11/12 (Patricio): 20% off en los productos con 🔥 (no liquidación: Carter's le hace el descuento FESTIVE).
+   12/12 (Patricio): la promo aplica solo si el carrito tiene 3 productos 🔥 o más; los que no tienen 🔥 no cuentan */
 var PROMO_MIN=3,PROMO_PCT=0.2;
-function pprom(i){return (cart.length>=PROMO_MIN&&i.promo)?Math.round(i.precio*(1-PROMO_PCT)/100)*100:i.precio;}
+function nprom(){return cart.filter(function(i){return i.promo;}).length;}
+function pprom(i){return (i.promo&&nprom()>=PROMO_MIN)?Math.round(i.precio*(1-PROMO_PCT)/100)*100:i.precio;}
 function calc(){
   var off={},tot=0,ah=0;
   cart.forEach(function(i,k){var p=pprom(i);if(p<i.precio){off[k]=p;ah+=i.precio-p;}tot+=p;});
@@ -14684,7 +14686,7 @@ function sync(){
   });
   if(n) h+='<div class="li" style="border:0"><div><b>Total del pedido</b></div><div><b>'+money(c.total)+'</b></div></div>';
   if(c.ahorro) h+='<div class="ahorro"><span>Ahorrás con la promo 🔥</span><span>−'+money(c.ahorro)+'</span></div>';
-  else if(n&&n<PROMO_MIN&&cart.some(function(i){return i.promo;})) h+='<div class="ahorro" style="color:#c2410c"><span>Sumá '+(PROMO_MIN-n)+(PROMO_MIN-n===1?' producto más':' productos más')+' y los 🔥 tienen 20% off</span></div>';
+  else if(nprom()&&nprom()<PROMO_MIN){var fp=PROMO_MIN-nprom();h+='<div class="ahorro" style="color:#c2410c"><span>Sumá '+fp+(fp===1?' producto 🔥 más':' productos 🔥 más')+' y tenés 20% off en los 🔥</span></div>';}
   document.getElementById('items').innerHTML=h||'<p class="sub">Tu pedido está vacío.</p>';
   document.querySelectorAll('#items button').forEach(function(b){
     b.onclick=function(){cart.splice(+b.dataset.k,1);sync();if(!cart.length)cerrar();};

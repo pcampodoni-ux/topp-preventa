@@ -41,17 +41,19 @@ h2{font-size:17px;margin:4px 0 12px}
   var L=document.getElementById('lista');
   if(!items.length){L.innerHTML='<div class="vac">No hay productos en este link.</div>';return;}
   fetch('./?t='+Date.now(),{cache:'no-store'}).then(function(r){return r.text();}).then(function(h){
-    var d=new DOMParser().parseFromString(h,'text/html'),tot=0,html='';
+    var d=new DOMParser().parseFromString(h,'text/html'),tot=0,html='',ahorro=0;
+    /* 12/12 (Patricio): 20% off en los productos 🔥 solo si el pedido tiene 3 o más productos 🔥 (igual que el carrito) */
+    var npr=items.filter(function(it){var c=d.querySelector('.card[data-code="'+it.code.replace(/"/g,'')+'"]');return c&&c.dataset.promo==='1';}).length;
     var MN={carters:"Carter's",oshkosh:'OshKosh',hm:'H&M',gapfactory:'GAP Factory',skiphop:'Skip Hop'};
     items.forEach(function(it,k){
       var c=d.querySelector('.card[data-code="'+it.code.replace(/"/g,'')+'"]');
       if(!c){html+='<div class="it"><div><div class="n">'+(k+1)+'. Producto</div><h3>Ya no está publicado</h3><div class="d">Código '+it.code+' · Talle '+it.talle+'</div></div></div>';return;}
-      var img=c.querySelector('img'),p=+c.dataset.precio;tot+=p;
+      var img=c.querySelector('img'),p0=+c.dataset.precio,pro=c.dataset.promo==='1'&&npr>=3,p=pro?Math.round(p0*0.8/100)*100:p0;tot+=p;ahorro+=p0-p;
       html+='<a class="it" href="./?p='+encodeURIComponent(it.code)+'"><img src="'+(img?img.getAttribute('src'):'')+'" alt="" loading="lazy">'+
         '<div><div class="n">'+(k+1)+'. '+(MN[c.dataset.marca]||c.dataset.marca||'')+'</div><h3>'+c.dataset.nom.replace(/^(GAP|OshKosh|Skip Hop|H&M|Carter's) · /,'')+'</h3>'+
-        '<div class="d">Talle <b>'+it.talle+'</b> · '+money(p)+'</div><div class="c">Código '+it.code+'</div></div></a>';
+        '<div class="d">Talle <b>'+it.talle+'</b> · '+money(p)+(pro?' <s style="opacity:.6">'+money(p0)+'</s> 🔥 −20%':'')+'</div><div class="c">Código '+it.code+'</div></div></a>';
     });
-    html+='<div class="tot"><span>Total del pedido</span><span>'+money(tot)+'</span></div>'+
+    html+=(ahorro?'<div class="sena"><span>Ahorro con la promo 🔥</span><span>−'+money(ahorro)+'</span></div>':'')+'<div class="tot"><span>Total del pedido</span><span>'+money(tot)+'</span></div>'+
       '<div class="sena"><span>Seña ('+items.length+' × '+money(SENA)+')</span><span>'+money(items.length*SENA)+'</span></div>';
     document.getElementById('tit').textContent='Pedido con fotos · '+items.length+(items.length===1?' producto':' productos');
     L.innerHTML=html;
