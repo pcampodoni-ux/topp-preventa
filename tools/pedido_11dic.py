@@ -94,7 +94,7 @@ for r in rows:
         p = x900(c + R.GANANCIA[rol] * COT); inf['no liquidación por encima del techo (12/12)'] += 1
     fijo = None
     if cat == 'Packs de Bodies':
-        n = R.n_pack(r['nombre'], 5); fijo = 54900 if n == 3 else (59900 if 4 <= n <= 5 else None)
+        n = R.n_pack(r['nombre'], 5); fijo = 54900 if n == 3 else (59900 if n == 4 else (62900 if n == 5 else None))   # 12/12: pack de 5 sube $3.000
     elif cat == 'Pijamas de Polar':
         fijo = 35900
     if r['code'] in R.FIJOS and (p is None or p > R.FIJOS[r['code']]): fijo = R.FIJOS[r['code']]

@@ -70,7 +70,8 @@ def card(r, marca):
     # primero las categorías más atractivas (sets y conjuntos, packs de bodies, pijamas…) y en cada una del más barato al más caro.
     # Dentro de cada categoría, los que tienen 3 talles o más van antes que los de 1 o 2 talles (se ven menos atractivos).
     pri = ATRACTIVO.get(r['cat'], 9) * 2 + (1 if len(t) < 3 else 0)
-    pri -= 100 if r.get('promo') == '1' else 0   # 11/12 (Patricio): los productos en promo 🔥 aparecen primero en cada pestaña
+    pri -= 100 if r.get('promo') == '1' else 0
+    if r['cat'] == 'Packs de Bodies' and re.match(r'Pack 2 ', r['nombre']): pri += 1000   # 12/12 (Patricio): packs de 2 bodies al final   # 11/12 (Patricio): los productos en promo 🔥 aparecen primero en cada pestaña
     return (ORDEN_GRUPOS.index(grupo), pri, p, CATS.index(r['cat']), art), set(t), set(eds)
 
 items, talles, edades = [], set(), set()
