@@ -1,5 +1,89 @@
 [
 {
+"url": "https://www.wowcyk.com/productos/gap-remera-logo-roja-y87uk/",
+"nombre": "GAP Remera Logo Roja",
+"img": "https://acdn-us.mitiendanube.com/stores/822/139/products/gaprem_5-e43f285003f22209bc17976033864155-640-0.jpg",
+"desc": "GAP Remera Logo RojaLa clásica remera de manga corta roja con el logo de GAP en letras azul marino al frente.Talle 14-16 (XXL de GAP).Color: rojo.Marca: GAP....",
+"sku": "632990011",
+"precio": 34900,
+"opciones_nombres": [],
+"variantes": [
+{
+"opciones": [
+"Rojo",
+"14-16"
+],
+"stock": 1,
+"disponible": true,
+"precio": 34900,
+"sku": "632990011"
+}
+]
+},
+{
+"url": "https://www.wowcyk.com/productos/gap-remera-logo-azul-marino-t50m0/",
+"nombre": "GAP Remera Logo Azul Marino",
+"img": "https://acdn-us.mitiendanube.com/stores/822/139/products/gaprem_4-db2e734a4d5e1b456617976033807532-640-0.jpg",
+"desc": "GAP Remera Logo Azul MarinoLa clásica remera de manga corta azul marino con el logo de GAP en letras blancas al frente.Talle 14-16 (XXL de GAP).Color: azul m...",
+"sku": "632990041",
+"precio": 34900,
+"opciones_nombres": [],
+"variantes": [
+{
+"opciones": [
+"Azul marino",
+"14-16"
+],
+"stock": 1,
+"disponible": true,
+"precio": 34900,
+"sku": "632990041"
+}
+]
+},
+{
+"url": "https://www.wowcyk.com/productos/gap-remera-logo-gris-1k5xx/",
+"nombre": "GAP Remera Logo Gris",
+"img": "https://acdn-us.mitiendanube.com/stores/822/139/products/gaprem_3-80bf116dc001abe79417976033761550-640-0.jpg",
+"desc": "GAP Remera Logo GrisLa clásica remera de manga corta gris melange con el logo de GAP en letras azul marino al frente.Talle 14-16 (XXL de GAP).Color: gris.Mar...",
+"sku": "632990031",
+"precio": 34900,
+"opciones_nombres": [],
+"variantes": [
+{
+"opciones": [
+"Gris",
+"14-16"
+],
+"stock": 1,
+"disponible": true,
+"precio": 34900,
+"sku": "632990031"
+}
+]
+},
+{
+"url": "https://www.wowcyk.com/productos/gap-remera-logo-rosa-61pun/",
+"nombre": "GAP Remera Logo Rosa",
+"img": "https://acdn-us.mitiendanube.com/stores/822/139/products/gaprem_2-2c7916daea8274ec4817976033148926-640-0.jpg",
+"desc": "GAP Remera Logo RosaRemera de manga corta entallada, rosa, con el logo de GAP en letras blancas al frente.Talle 14-16 (XXL de GAP).Color: rosa.Marca: GAP.¿Qu...",
+"sku": "453153101",
+"precio": 34900,
+"opciones_nombres": [],
+"variantes": [
+{
+"opciones": [
+"Rosa",
+"14-16"
+],
+"stock": 1,
+"disponible": true,
+"precio": 34900,
+"sku": "453153101"
+}
+]
+},
+{
 "url": "https://www.wowcyk.com/productos/short-noa-1a1vr/",
 "nombre": "Short Noa Cordón Rojo",
 "img": "https://acdn-us.mitiendanube.com/stores/822/139/products/a3cdc97e-3886-48de-8512-b71ebf71c0c8-2ccb900472b505a1fb17935376782702-640-0.webp",
@@ -5834,8 +5918,8 @@
 "Celeste",
 "9M"
 ],
-"stock": 1,
-"disponible": true,
+"stock": 0,
+"disponible": false,
 "precio": 47900,
 "sku": "1T165310"
 },
@@ -6433,7 +6517,7 @@
 "Celeste",
 "9M"
 ],
-"stock": 2,
+"stock": 1,
 "disponible": true,
 "precio": 41900,
 "sku": "1S958610"
@@ -6930,8 +7014,8 @@
 "Surtido",
 "9M"
 ],
-"stock": 1,
-"disponible": true,
+"stock": 0,
+"disponible": false,
 "precio": 51900,
 "sku": "1S926010"
 },
@@ -45639,9 +45723,9 @@
 },
 {
 "url": "https://www.wowcyk.com/productos/gap-remera-logo/",
-"nombre": "GAP Remera Logo",
+"nombre": "GAP Remera Logo Blanca con Flores",
 "img": "https://acdn-us.mitiendanube.com/stores/822/139/products/gaprem_1-7a3f7925bb1991d8ff17962186538917-640-0.webp",
-"desc": "GAP Remera LogoLa clásica remera de manga corta con el logo de GAP al frente.Talle 14-16 (XXL de GAP).Elegí el color: blanco, rosa, gris, azul marino o rojo....",
+"desc": "GAP Remera Logo Blanca con FloresRemera de manga corta entallada, blanca, con el logo de GAP en letras grises y florcitas de colores al frente.Talle 14-16 (X...",
 "sku": "1178675001",
 "precio": 34900,
 "opciones_nombres": [],
@@ -45655,46 +45739,6 @@
 "disponible": true,
 "precio": 34900,
 "sku": "1178675001"
-},
-{
-"opciones": [
-"Rosa",
-"14-16"
-],
-"stock": 1,
-"disponible": true,
-"precio": 34900,
-"sku": "453153101"
-},
-{
-"opciones": [
-"Gris",
-"14-16"
-],
-"stock": 1,
-"disponible": true,
-"precio": 34900,
-"sku": "632990031"
-},
-{
-"opciones": [
-"Azul marino",
-"14-16"
-],
-"stock": 1,
-"disponible": true,
-"precio": 34900,
-"sku": "632990041"
-},
-{
-"opciones": [
-"Rojo",
-"14-16"
-],
-"stock": 1,
-"disponible": true,
-"precio": 34900,
-"sku": "632990011"
 }
 ]
 },
