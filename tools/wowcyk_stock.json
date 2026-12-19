@@ -185,8 +185,8 @@
 "opciones": [
 "3M"
 ],
-"stock": 1,
-"disponible": true,
+"stock": 0,
+"disponible": false,
 "precio": 69900,
 "sku": "1U424910"
 },
@@ -2485,8 +2485,8 @@
 "Azul",
 "3M"
 ],
-"stock": 1,
-"disponible": true,
+"stock": 0,
+"disponible": false,
 "precio": 32900,
 "sku": "1S917310"
 },
@@ -26681,7 +26681,7 @@
 "Palta",
 "OSZ"
 ],
-"stock": 2,
+"stock": 1,
 "disponible": true,
 "precio": 47900,
 "sku": "307252"
