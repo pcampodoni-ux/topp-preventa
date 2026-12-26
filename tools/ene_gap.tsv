@@ -68,7 +68,7 @@ code	cat	gen	nombre	usd	talles	img	fijo	marca	usd_lista	orig	off	en	costo
 1174649001	Shorts	Nena	GAP · Short Rosa Floral Cerezas	4.99	2T|3T	61/804/171/cn61804171.png	25900	gapfactory	9.97	39.99	88	babyGap Pull-On Embroidered Mom Jean Shorts - Pink cherry blossom floral	12474
 1174694041	Pantalones	Nena	GAP · Pantalón Jogging Logo Rojo Beige	5.50	2T|3T|4T|5T	62/212/145/cn62212145.png	31900	gapfactory	10.99	34.99	84	babyGap Relaxed Pull-On Logo Joggers - Apples red beige	15579
 1174698031	Buzos	Nena	GAP · Campera Buzo con Cierre Logo Roja Beige	11.49	2T|3T|4T	62/403/522/cn62403522.png	39900	gapfactory	22.99	39.99	71	babyGap Logo Zip Hoodie - Apples red beige	30618
-1174720011	Remeras	Nena	GAP · Remera Disney Estampada Naranja	3.48	12M|18M|24M	62/349/962/cn62349962.png	29900	gapfactory	6.97	24.99	86	babyGap × Disney Graphic T-Shirt - Icy orange moana	10671
+1174720011	Remeras	Nena	GAP · Remera Moana Estampada Naranja	3.48	12M|18M|24M	62/349/962/cn62349962.png	23900	gapfactory	6.97	24.99	86	babyGap × Disney Graphic T-Shirt - Icy orange moana	10671
 1174720031	Remeras	Nena	GAP · Remera Lilo & Stitch Estampada Rosa	3.48	12M|18M|24M	62/167/925/cn62167925.png	23900	gapfactory	6.97	24.99	86	babyGap × Disney Graphic T-Shirt - Primrose pink vacay vibes stitch	10671
 1174722001	Remeras	Nena	GAP · Remera Snoopy Estampada Violeta Lavanda	4.99	12M|18M|24M|2T|3T|4T|5T	62/038/970/cn62038970.png	29900	gapfactory	9.97	24.99	80	babyGap Graphic T-Shirt - Nostalgic purple lavender snoopy beach	13354
 1174722021	Remeras	Nena	GAP · Remera Snoopy Estampada Gris	4.50	12M|18M|24M|2T|3T|4T|5T	62/349/402/cn62349402.png	29900	gapfactory	8.99	24.99	82	babyGap Graphic T-Shirt - Cast iron gray bow snoopy	12483
@@ -264,16 +264,13 @@ code	cat	gen	nombre	usd	talles	img	fijo	marca	usd_lista	orig	off	en	costo
 1184557051	Buzos	Nena	GAP · Buzo Escocés Corazones	8.49	12M|18M|24M|3T|4T|5T	63/488/041/cn63488041.png	39900	gapfactory	16.99	24.99	66	babyGap Crewneck Sweatshirt - Plaid logo heart	25289
 1184559031	Remeras	Nena	GAP · Remera Estampada Roja (modelo 9)	7.49	12M|18M|24M|2T|3T|4T|5T	63/890/959/cn63890959.png	29900	gapfactory	7.49	14.99	50	babyGap Graphic T-Shirt - Modern red	17794
 1184559041	Remeras	Nena	GAP · Remera Estampada Happy Everything	7.49	12M|18M|24M|2T|3T|4T|5T	63/728/519/cn63728519.png	29900	gapfactory	7.49	14.99	50	babyGap Graphic T-Shirt - Happy everything	17794
-1184559091	Remeras	Nena	GAP · Remera Estampada Azul Marino (Vintage Navy Dogs)	3.00	12M|18M|24M|2T|3T|4T|5T	63/667/758/cn63667758.png	22900	gapfactory	5.99	14.99	80	babyGap Graphic T-Shirt - Vintage navy dogs	9819
 1184561001	Pantalones	Nena	GAP · Pantalón Jogging Polar Estampado Violeta	7.99	12M|18M|24M|2T|3T|4T|5T	63/681/279/cn63681279.png	34900	gapfactory	7.99	19.99	60	babyGap Relaxed Pull-On Print Fleece Joggers - Penguin purple	20002
 1184563011	Pantalones	Nena	GAP · Calza Morley Estampada Azul	7.99	12M|18M|24M|2T|3T|4T|5T	63/705/281/cn63705281.png	34900	gapfactory	7.99	19.99	60	babyGap Pull-On Print Ribbed Flare Leggings - Essential blue	20002
 1184563021	Pantalones	Nena	GAP · Calza Morley Estampada Rosa (Pink Trellis)	9.99	12M|18M|24M|2T|3T|4T|5T	63/681/300/cn63681300.png	34900	gapfactory	9.99	19.99	50	babyGap Pull-On Print Ribbed Flare Leggings - Pink trellis	23554
-1184563031	Pantalones	Nena	GAP · Calza Morley Estampada Tiny Dancer	7.00	12M|18M|24M|2T|3T|4T|5T	63/705/273/cn63705273.png	34900	gapfactory	13.99	19.99	65	babyGap Pull-On Print Ribbed Flare Leggings - Tiny dancer	18243
 1184567011	Buzos	Nena	GAP · Buzo Estampado Azul (Essential Blue Penguin)	11.99	12M|18M|24M|2T|3T|4T|5T	63/705/250/cn63705250.png	39900	gapfactory	23.99	34.99	66	babyGap Crewneck Graphic Sweatshirt - Essential blue penguin	31506
 1184576011	Remeras	Nena	GAP · Remera Estampada Azul Corazones	8.99	12M|18M|24M|2T|3T|4T|5T	63/890/859/cn63890859.png	29900	gapfactory	8.99	14.99	40	babyGap Print Crewneck T-Shirt - Ditsy blue hearts	20458
 1184576051	Remeras	Nena	GAP · Remera Estampada Roja (modelo 11)	8.99	12M|18M|24M|2T|3T|4T|5T	63/890/851/cn63890851.png	29900	gapfactory	8.99	14.99	40	babyGap Print Crewneck T-Shirt - Modern red	20458
 1184577001	Vestidos	Nena	GAP · Vestido Estampado Azul Corazones	14.99	12M|18M|24M|2T|3T|4T|5T	63/908/658/cn63908658.png	44900	gapfactory	14.99	24.99	40	babyGap Print Jersey Dress - Ditsy blue hearts	33315
-1184589011	Remeras	Nena	GAP · Remera Morley Tiny Dancer	7.00	12M|18M|24M|2T|3T|4T|5T	63/573/914/cn63573914.png	29900	gapfactory	13.99	19.99	65	babyGap Ribbed Crewneck T-Shirt - Tiny dancer	16924
 1184593011	Vestidos	Nena	GAP · Vestido Crudo Multicolor	11.49	12M|18M|24M|2T|3T|4T|5T	63/331/183/cn63331183.png	43900	gapfactory	22.99	39.99	71	babyGap Sweatshirt Dress - Multi bows ivory	27098
 1184594001	Buzos	Nena	GAP · Buzo Escocés	11.99	4T|5T	63/806/858/cn63806858.png	39900	gapfactory	23.99	34.99	66	babyGap Lil' Sis Crewneck Sweatshirt - Plaid family logo fill	31506
 1184596001	Vestidos	Nena	GAP · Vestido Morley Rojo Escocés	13.99	12M|18M|24M|2T|3T	63/247/877/cn63247877.png	44900	gapfactory	27.99	39.99	65	babyGap Ribbed Plaid Dress - Red plaid	31539
@@ -302,14 +299,11 @@ code	cat	gen	nombre	usd	talles	img	fijo	marca	usd_lista	orig	off	en	costo
 1185795031	Buzos	Nene	GAP · Buzo Marrón	7.50	8|10|12	64/202/499/cn64202499.png	39900	gapfactory	14.99	29.99	75	Kids Relaxed Crewneck Sweatshirt - Mojave brown	23530
 1185795041	Buzos	Nene	GAP · Buzo Snowboarder	11.99	4-5|6-7|8|10|12|14-16	63/873/484/cn63873484.png	39900	gapfactory	11.99	29.99	60	Kids Relaxed Crewneck Sweatshirt - Snowboarder	31506
 1185802001	Remeras	Nene	GAP · Remera Logo Azul (Blue Space Jam)	8.99	4-5|6-7|8|10|12|14-16	63/574/028/cn63574028.png	29900	gapfactory	8.99	29.99	70	GapKids WB™ Space Jam Logo T-Shirt - Blue space jam	20458
-1186439001	Pijamas	Nena	GAP · Pijama Osito Brannan Rosa Cerezas	8.49	NB|3M|6M	63/880/700/cn63880700.png	39900	gapfactory	16.99	29.99	72	Baby Recycled Cozy Brannan Bear PJ One-Piece - Pink cherry blossom	25949
 1186439011	Pijamas	Nena	GAP · Pijama Osito Brannan Azul	8.49	3M|6M	63/751/827/cn63751827.png	39900	gapfactory	16.99	29.99	72	Baby Recycled Cozy Brannan Bear PJ One-Piece - Essential blue	25949
 1187443001	Remeras	Nene	GAP · Remera Estampada Brooklyn Azul Marino (Navy Blue Logo)	8.99	12M|18M|24M|2T|3T|4T|5T	63/286/808/cn63286808.png	29900	gapfactory	8.99	14.99	40	babyGap Brooklyn Graphic T-Shirt - Navy blue logo	20458
 1187812011	Sets 2 Piezas	Nena	GAP · Set 2 Piezas Rosa Cerezas	9.99	2T|3T|4T|5T	63/501/315/cn63501315.png	44900	gapfactory	19.99	29.99	67	babyGap Two-Piece Outfit Set - Pink rose mist cherry	25754
 1188688001	Remeras	Nene	GAP · Remera Star Wars Estampada Negra (modelo 13)	8.99	4-5|6-7|8|10|12	63/393/497/cn63393497.png	29900	gapfactory	17.99	29.99	70	GapKids Star Wars™ Graphic T-Shirt - Black	20458
-1188946051	Remeras	Nena	GAP · Remera Estampada Holly	6.79	6-7|8|10|12|14-16	64/202/554/cn64202554.png	29900	gapfactory	6.79	16.99	60	Kids Graphic T-Shirt - Holly	16551
 1189219021	Pantalones	Nena	GAP · Calza Blanca Roja	9.99	4-5|6-7|8|10|12|14-16	63/667/778/cn63667778.png	34900	gapfactory	9.99	24.99	60	Kids Stretch Jersey Leggings - Red bows white	23554
-1189240001	Remeras	Nena	GAP · Remera Estampada Crudo (Ivory Hello Kitty)	9.49	4-5|6-7|8|10|12|14-16	64/195/531/cn64195531.png	29900	gapfactory	18.99	34.99	73	Kids Relaxed Graphic T-Shirt - Ivory hello kitty	21346
 1189458001	Remeras	Nene	GAP · Remera Estampada Moonstone (Moonstone)	4.50	4-5|6-7	63/421/781/cn63421781.png	25900	gapfactory	8.99	16.99	74	Kids Graphic T-Shirt - Moonstone	12483
 1189458031	Remeras	Nene	GAP · Remera Estampada Marrón (Terra Brown)	4.50	4-5|8|10|12|14-16	63/421/778/cn63421778.png	25900	gapfactory	8.99	16.99	74	Kids Graphic T-Shirt - Terra brown	12483
 1194065001	Remeras	Nena	GAP · Remera Estampada Rosa Ositos (Girl Pink Bear)	8.99	12M|18M|24M|2T|3T|4T|5T	63/931/067/cn63931067.png	29900	gapfactory	8.99	14.99	40	babyGap Graphic T-Shirt - Girl pink bear	20458

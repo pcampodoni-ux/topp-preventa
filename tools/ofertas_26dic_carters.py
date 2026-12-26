@@ -7,8 +7,10 @@ T = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, T)
 import precio as P, regla_precios as R
 COT = 1660; MAX = 20; MIN = 4; P.COT = COT
 FIESTA = re.compile(r"christmas|holiday|santa\b|reindeer|xmas|jolly|merry|halloween|pumpkin|snowman|gingerbread|candy ?cane|party monster|hanukkah|ghost|skeleton|costume|\belf\b|grinch|thanksgiving|turkey|nutcracker|snowflake|4th of july|fourth of july|americana|rudolph|1st easter", re.I)
-raw = json.load(open(sys.argv[1])); F = {}; conv = []; inf = collections.Counter()
+raw = json.load(open(sys.argv[1])); F = {}; conv = []; FUERA_FOTO = set(open(os.path.join(T, 'ene_fuera_fotos.txt')).read().split())   # Navidad/Halloween que el nombre no dice (visto en las fotos)
+inf = collections.Counter()
 for r in raw:
+    if r['code'] in FUERA_FOTO: continue
     if r.get('gone') or not r.get('vs') or not r.get('name'): continue
     segs = set((r.get('seg') or '').split(',')) - {''}
     if FIESTA.search(r['name']): inf['Navidad/Halloween'] += 1; continue
@@ -38,6 +40,7 @@ for r in csv.DictReader(open('/tmp/ene_trad.tsv', encoding='utf-8'), delimiter='
         if r['code'] in R.FORZADOS: fijo = R.FORZADOS[r['code']]
         if fijo and fijo - c >= MIN * COT: p = fijo
         elif p is None: inf['no deja el mínimo dentro del techo'] += 1; continue
+    if re.search(r'Pajama Hoodie', f['name']): r['nombre'] = r['nombre'].replace('Pijama de Polar', 'Buzo de Pijama Polar', 1)
     if re.search(r'Pajama Bottoms|Pajama Pants', f['name'], re.I) and not re.search('Set', f['name']): r['nombre'] = r['nombre'].replace('Pijama', 'Pantalón de Pijama', 1)
     r['nombre'] = r['nombre'].replace('Frisa Liviana', 'de Algodón Liviano'); r['fijo'] = str(p); r['promo'] = ''; r['liq'] = '1' if cl else ''; r['en'] = f['name']; r['costo'] = str(round(c)); out.append(r)
 cols = ['code', 'cat', 'gen', 'nombre', 'usd', 'talles', 'img', 'fijo', 'marca', 'promo', 'liq', 'en', 'costo']

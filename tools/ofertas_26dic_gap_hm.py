@@ -18,18 +18,21 @@ def poner(r, inf):
     if p is None: inf['no deja USD 5 dentro del techo'] += 1; return None
     r['fijo'] = str(p); r['costo'] = str(round(c)); return r
 
-MOT = [('peppa', 'Peppa Pig'), ('stitch', 'Lilo & Stitch'), ('/cars', 'Cars'), ('ultimate', ''), ('lilo', 'Lilo & Stitch'), ('hello kitty', 'Hello Kitty'), ('minecraft', 'Minecraft'), ('bluey', 'Bluey'), ('paw patrol', 'Paw Patrol'), ('mickey', 'Mickey'), ('minnie', 'Minnie'), ('lion king', 'El Rey León'), ('winnie', 'Winnie the Pooh'),
+MOT = [('moana', 'Moana'), ('peppa', 'Peppa Pig'), ('stitch', 'Lilo & Stitch'), ('/cars', 'Cars'), ('ultimate', ''), ('lilo', 'Lilo & Stitch'), ('hello kitty', 'Hello Kitty'), ('minecraft', 'Minecraft'), ('bluey', 'Bluey'), ('paw patrol', 'Paw Patrol'), ('mickey', 'Mickey'), ('minnie', 'Minnie'), ('lion king', 'El Rey León'), ('winnie', 'Winnie the Pooh'),
        ('snoopy', 'Snoopy'), ('mario', 'Super Mario'), ('sonic', 'Sonic'), ('pok', 'Pokémon'), ('simpson', 'Los Simpson'), ('garfield', 'Garfield'), ('spongebob', 'Bob Esponja'), ('my melody', 'My Melody'), ('kpop', 'KPop Demon Hunters'), ('spider-man', 'Spider-Man'), ('spiderman', 'Spider-Man'),
        ('cinnamoroll', 'Cinnamoroll'), ('gabby', 'La Casa de Gabby'), ('frozen', 'Frozen'), ('squishmallows', 'Squishmallows'), ('miffy', 'Miffy'), ('champions', 'Champions League'), ('nasa', 'NASA'), ('hot wheels', 'Hot Wheels'), ('barbie', 'Barbie'), ('marvel', 'Marvel'), ('disney', 'Disney'), ('princess', 'Princesas'), ('capyfun', 'Carpinchos'), ('smiley', 'Smiley'), ('pochacco', 'Pochacco'), ('honda', 'Honda'),
        ('teddy bear', 'Ositos'), ('bear', 'Ositos'), ('dinosaur', 'Dinosaurios'), ('triceratops', 'Dinosaurios'), ('t. rex', 'Dinosaurios'), ('giraffe', 'Jirafas'), ('cherr', 'Cerezas'), ('heart', 'Corazones'), ('bows', 'Moños'), ('leopard', 'Animal Print'), ('unicorn', 'Unicornios'), ('whale', 'Ballenas'), ('boat', 'Barquitos'), ('raspberr', 'Frambuesas'), ('lemon', 'Limones'), ('panda', 'Pandas'),
        ('floral', 'Flores'), ('flower', 'Flores'), ('roses', 'Rosas'), ('strip', 'Rayas'), ('plaid', 'Escocés'), ('check', 'Escocés'), ('dot', 'Lunares'), ('vehicle', 'Vehículos'), ('cars', 'Autos'), ('space', 'Espacio'), ('fruit', 'Frutas'), ('bird', 'Pajaritos'), ('dog', 'Perritos'), ('horse', 'Caballos'), ('palm', 'Palmeras'), ('robot', 'Robot'), ('rainbow', 'Arcoíris'), ('butterfl', 'Mariposas'), ('star', 'Estrellas'), ('animal', 'Animales')]
 LIC = MOT[:MOT.index(('teddy bear', 'Ositos'))] + [('star wars', 'Star Wars'), ('batman', 'Batman'), ('superman', 'Superman'), ('toy story', 'Toy Story'), ('elsa', 'Frozen'), ('peanuts', 'Snoopy'), ('harry potter', 'Harry Potter'), ('jurassic', 'Jurassic World'), ('transformers', 'Transformers'), ('barbie', 'Barbie')]
 
+FUERA_FOTO = set(open(os.path.join(T, 'ene_fuera_fotos.txt')).read().split())   # Navidad/Halloween que el nombre no dice (visto en las fotos)
+
 # ---------- GAP ----------
 subprocess.run([sys.executable, os.path.join(T, 'gf_traducir.py')], env={**os.environ, 'GAP_MAX': '40'}, check=True, stdout=subprocess.DEVNULL)
 raw = {a['pid']: a for a in json.load(open(os.path.join(T, 'gf_raw.json')))}
 fl = json.load(open(os.path.join(T, 'ene_gap_flags.json'))); inf = collections.Counter(); out = []; seenG = collections.Counter()
 for r in csv.DictReader(open(os.path.join(T, 'gapfactory.tsv'), encoding='utf-8'), delimiter='\t'):
+    if r['code'] in FUERA_FOTO: continue
     a = raw[r['code']]; f = fl.get(r['code'])
     if not f: inf['sin dato de promo'] += 1; continue
     if r['cat'] in ('Accesorios', 'Medias', 'Packs de Bodies'): inf['accesorios y medias'] += 1; continue
@@ -64,6 +67,7 @@ def talle(s):
     m = re.fullmatch(r'([\d½]+(?:-[\d½]+)?)Y\+?', s); return f'{m.group(1)} años' if m else None
 inf = collections.Counter(); out = []; seen = collections.Counter()
 for code, t, cat, sr, sw, w0, red, img, sizes in json.load(open(os.path.join(T, 'ene_hm_raw.json'))):
+    if code in FUERA_FOTO: continue
     if FIESTA.search(t + ' ' + sw): inf['Navidad/Halloween'] += 1; continue
     if re.search(r'shoes|slipper|accessor|hats|sock|tights|outerwear|scarves|characters|sleepingbag|sports?$|bath|toys|bedding|blazer', cat) or re.search(r'case|slipper|tights|socks|hat\b|cap\b|beanie|mitten|bib|blanket|vest\b|padded', t, re.I): inf['calzado, accesorios y abrigo'] += 1; continue
     tal = list(dict.fromkeys(x for x in map(talle, sizes.split('|')) if x))
