@@ -34,7 +34,7 @@ for r in csv.DictReader(open('/tmp/ene_trad.tsv', encoding='utf-8'), delimiter='
         if not cl and cat not in ('Packs de Bodies', 'Pijamas', 'Pijamas de Polar', 'Sets 2 Piezas'): inf['no liquidación, otra categoría'] += 1; continue
         p, c, rol = R.regla(cat, r['nombre'], usd, COT); fijo = None
         if cat == 'Packs de Bodies':
-            n = R.n_pack(r['nombre'], 5); fijo = 54900 if n == 3 else (54900 if n in (4, 5) else None)   # 26/12 (Patricio): packs de 4 y 5 a $54.900, Carter's los bajó a USD 10
+            n = R.n_pack(r['nombre'], 5); fijo = 54900 if n == 3 else (59900 if n in (4, 5) else None)   # 26/12 14:13 (Patricio): packs de 4 y 5 a $59.900 (a la mañana estuvieron a $54.900)
         elif cat == 'Pijamas de Polar': fijo = 35900
         if r['code'] in R.FIJOS and (p is None or p > R.FIJOS[r['code']]): fijo = R.FIJOS[r['code']]
         if r['code'] in R.FORZADOS: fijo = R.FORZADOS[r['code']]
