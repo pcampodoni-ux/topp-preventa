@@ -3,6 +3,7 @@
 FLETE_PRENDA_USD = 6.94   # = peso_kg x flete_USD_kg (calibrado con pedidos de junio)
 MARGEN = 1.9
 COT = 1660           # dólar MEP del 26/12/2026 (La Nación $1.660,59) para el pedido de enero; antes $1.651
+FLETE_KG = 27.5      # USD por kilo del courier (Patricio, 26/12/2026 17:22; antes 26,5)
 UMBRAL_PSICO = 3000  # $70.000–$72.990 -> $69.900
 def precio(usd, cot, flete=None):
     raw = (usd*1.07 + (FLETE_PRENDA_USD if flete is None else flete)) * cot * MARGEN

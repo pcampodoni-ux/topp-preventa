@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Regla de precios TOPP por rol de prenda (Patricio, 25/11/2026 07:34: "aplicá esa regla a toda la tienda").
 
-  costo real  = (USD pagado × 1,07 + peso_kg × USD 26,5 + USD 0,85) × cotización Ualá   (el flete se suma, no se multiplica)
+  costo real  = (USD pagado × 1,07 + peso_kg × USD 27,5 (precio.FLETE_KG) + USD 0,85) × cotización Ualá   (el flete se suma, no se multiplica)
   precio      = costo + ganancia objetivo del rol, redondeado al X.900 más cercano
   techo       = precio máximo de la categoría: si el precio lo pasa, queda en el techo
   mínimo      = si en el techo deja menos de USD 5, el producto sale de la landing
@@ -61,7 +61,7 @@ def regla(cat, nombre, usd, cot=None):
         # cada prenda extra (pack de 3 remeras: $59.900); rol ticket. Antes se los trataba como una sola prenda y salían todos.
         n = n_pack(nombre, 2); peso = PESO[cat] * n
         techo = int(round(TECHO.get(cat, 44900) * (1 + 0.5 * (n - 1)) / 1000)) * 1000 - 100
-        cost = (usd * 1.07 + peso / 1000 * 26.5 + 0.85) * (cot or P.COT)
+        cost = (usd * 1.07 + peso / 1000 * P.FLETE_KG + 0.85) * (cot or P.COT)
         p = min(int(round((cost + GANANCIA['ticket'] * (cot or P.COT) + 100) / 1000)) * 1000 - 100, techo)
         return (p if p - cost >= MIN_USD * (cot or P.COT) else None), cost, 'ticket'
     elif cat == 'Sets 2 Piezas' and re.search(r'3 Piezas', nombre, re.I):
@@ -69,7 +69,7 @@ def regla(cat, nombre, usd, cot=None):
     else:
         peso = PESO.get(cat, 120); techo = TECHO.get(cat, 44900)
     rol = 'ticket' if LICENCIA.search(nombre) else ROL.get(cat, 'volumen')
-    costo = (usd * 1.07 + peso / 1000 * 26.5 + 0.85) * cot
+    costo = (usd * 1.07 + peso / 1000 * P.FLETE_KG + 0.85) * cot
     p = int(round((costo + GANANCIA[rol] * cot + 100) / 1000)) * 1000 - 100
     p = min(p, techo)
     if p - costo < MIN_USD * cot:

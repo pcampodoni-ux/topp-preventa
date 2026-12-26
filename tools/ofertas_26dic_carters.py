@@ -22,7 +22,7 @@ json.dump(conv, open('/tmp/ene_conv.json', 'w'))
 o = subprocess.run([sys.executable, os.path.join(T, 'carters_traducir.py'), '--entrada', '/tmp/ene_conv.json', '--salida', '/tmp/ene_trad.tsv', '--max', '30'], capture_output=True, text=True, cwd=T); print(o.stdout.strip()[:600], o.stderr[-400:])
 PESO_SH = [(r'Bottle|Tumbler', 220), (r'Cup|Sippy|Bowl|Plate|Utensil|Spoon|Fork|Snack|Container', 150), (r'Bib', 60), (r'Lunch|Backpack', 400), (r'Bag|Tote|Duffle', 450), (r'Tub', 900), (r'Towel|Hooded', 300), (r'Spout', 100)]
 def x900(v): return int(round((v + 100) / 1000)) * 1000 - 100
-def costo(usd, g): return (usd * 1.07 + g / 1000 * 26.5 + .85) * COT
+def costo(usd, g): return (usd * 1.07 + g / 1000 * P.FLETE_KG + .85) * COT
 out = []
 for r in csv.DictReader(open('/tmp/ene_trad.tsv', encoding='utf-8'), delimiter='\t'):
     f = F[r['code']]; usd = float(r['usd']); cat = r['cat']; cl = bool(f.get('cl')); sh = r['marca'] == 'skiphop'

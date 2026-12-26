@@ -12,9 +12,9 @@ def poner(r, inf):
     usd = float(r['usd'])
     p, c, rol = R.regla(r['cat'], r['nombre'], usd, COT)
     if r['cat'] == 'Pijamas' and re.match(r'Pack 2', r['nombre']):      # dos pijamas: doble peso
-        c = (usd * 1.07 + .43 * 26.5 + .85) * COT; p = min(x900(c + 15 * COT), 59900); p = p if p - c >= 5 * COT else None
+        c = (usd * 1.07 + .43 * P.FLETE_KG + .85) * COT; p = min(x900(c + 15 * COT), 59900); p = p if p - c >= 5 * COT else None
     if r['cat'] == 'Packs de Bodies':                                   # los de H&M salen por la regla del pack
-        n = R.n_pack(r['nombre'], 2); c = (usd * 1.07 + .06 * n * 26.5 + .85) * COT; p = min(x900(c + 10 * COT), {2: 39900, 3: 49900}.get(n, 59900)); p = p if p - c >= 5 * COT else None
+        n = R.n_pack(r['nombre'], 2); c = (usd * 1.07 + .06 * n * P.FLETE_KG + .85) * COT; p = min(x900(c + 10 * COT), {2: 39900, 3: 49900}.get(n, 59900)); p = p if p - c >= 5 * COT else None
     if p is None: inf['no deja USD 5 dentro del techo'] += 1; return None
     r['fijo'] = str(p); r['costo'] = str(round(c)); return r
 
