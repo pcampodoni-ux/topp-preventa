@@ -1,31 +1,23 @@
 name: Voz para videos (TTS)
 on:
   workflow_dispatch:
-    inputs:
-      voz:
-        description: Voz de edge-tts
-        default: es-AR-ElenaNeural
 permissions:
   contents: write
 jobs:
   tts:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
-      - run: pip install -U edge-tts
-      - name: Generar audios
-        run: |
-          mkdir -p out
-          python3 - <<'PY'
-          import json, subprocess, os
-          voz = os.environ.get('VOZ') or 'es-AR-ElenaNeural'
-          for s in json.load(open('tools/tts/segmentos.json')):
-              subprocess.run(['edge-tts', '--voice', voz, '--rate=+6%', '--text', s['texto'], '--write-media', f"out/{s['id']}.mp3"], check=True)
-          PY
-        env:
-          VOZ: ${{ github.event.inputs.voz }}
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: |
+          sudo apt-get install -y -q ffmpeg >/dev/null
+          pip install -q "setuptools<80" edge-tts
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q chatterbox-tts
+      - run: python tools/tts/humana.py
       - name: Subir a la rama tmp-tts
         run: |
           git config user.name "tts-bot"; git config user.email "tts-bot@users.noreply.github.com"
-          git checkout --orphan tmp-tts; git rm -rq --cached . ; git add -f out/*.mp3
-          git commit -qm "audios tts"; git push -f origin tmp-tts
+          git checkout --orphan tmp-tts; git rm -rq --cached . ; git add -f out; git commit -qm audios; git push -qf origin tmp-tts
