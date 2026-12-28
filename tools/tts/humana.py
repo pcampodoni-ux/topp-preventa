@@ -11,16 +11,3 @@ E={**L,'h2':"Con diseños hermosos, y de muy buena calidad: Carter's, GAP, OshKo
 for n,v in dict(ava='en-US-AvaMultilingualNeural',emma='en-US-EmmaMultilingualNeural',thalita='pt-BR-ThalitaMultilingualNeural').items():
     for k,t in E.items():
         r=subprocess.run(['edge-tts','--voice',v,'--rate=+4%','--text',t,'--write-media',f'out/{n}_{k}.mp3']);print(n,k,r.returncode,flush=True)
-ref="¡Hola! ¿Cómo estás? Mirá, te quería contar algo que me encantó. Llegó ropa nueva para los chicos, y la verdad es que es una belleza. Vení, que te la muestro."
-subprocess.run(['edge-tts','--voice','es-AR-ElenaNeural','--text',ref,'--write-media','ref.mp3'],check=True)
-subprocess.run(['ffmpeg','-y','-v','error','-i','ref.mp3','-ar','24000','-ac','1','ref.wav'],check=True)
-try:
-    import torch,torchaudio
-    from chatterbox.mtl_tts import ChatterboxMultilingualTTS
-    m=ChatterboxMultilingualTTS.from_pretrained(device='cpu')
-    for k,t in L.items():
-        for i in (1,2):
-            torch.manual_seed(10*i+int(k[1]))
-            w=m.generate(t,language_id='es',audio_prompt_path='ref.wav',exaggeration=.65,cfg_weight=.4,temperature=.8)
-            torchaudio.save(f'out/chat{i}_{k}.wav',w,m.sr);print('chat',k,i,flush=True)
-except Exception: traceback.print_exc();open('out/error.txt','w').write(traceback.format_exc())
