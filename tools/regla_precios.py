@@ -66,6 +66,10 @@ def regla(cat, nombre, usd, cot=None):
         return (p if p - cost >= MIN_USD * (cot or P.COT) else None), cost, 'ticket'
     elif cat == 'Sets 2 Piezas' and re.search(r'3 Piezas', nombre, re.I):
         peso = 200; techo = 69900
+    elif cat == 'Sets 2 Piezas' and re.search(r'4 Piezas', nombre, re.I):
+        peso = 250; techo = 54900          # 28/12 (Patricio); peso estimado
+    elif cat == 'Sets 2 Piezas' and usd >= 15:
+        peso = PESO[cat]; techo = 49900    # 28/12 (Patricio): el set de USD 16 va más caro que el de USD 10
     else:
         peso = PESO.get(cat, 120); techo = TECHO.get(cat, 44900)
     rol = 'ticket' if LICENCIA.search(nombre) else ROL.get(cat, 'volumen')
