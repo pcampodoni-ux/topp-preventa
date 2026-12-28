@@ -1,13 +1,8 @@
-import subprocess,sys,os,traceback
+import subprocess,os
 os.makedirs('out',exist_ok=True)
-L={'h1':"¡Ay, qué lindo es verlos estrenar ropa nueva!",
-'h2':"Con diseños hermosos, y de muy buena calidad. Cárters, Gap, Óshkosh, y Eich and Em.",
-'h3':"¡Y a un precio buenísimo! Remeras a veintidós mil novecientos. Vestidos a treinta y cuatro mil novecientos. Conjuntos a cuarenta y cuatro mil novecientos.",
-'h4':"Para que jueguen, y disfruten tranquilos.",
-'h5':"Total... después va todo al lavarropas.",
-'h6':"Elegí los que más te gusten, y reservalos con diez mil pesos cada uno.",
-'h7':"¡Hoy es el último día! Hasta las diez de la noche, en top, punto, uáusik, punto com."}
-E={**L,'h2':"Con diseños hermosos, y de muy buena calidad: Carter's, GAP, OshKosh, y H&M.",'h7':"¡Hoy es el último día! Hasta las diez de la noche, en topp punto wowcyk punto com."}
-for n,v in dict(ava='en-US-AvaMultilingualNeural',emma='en-US-EmmaMultilingualNeural',thalita='pt-BR-ThalitaMultilingualNeural').items():
-    for k,t in E.items():
-        r=subprocess.run(['edge-tts','--voice',v,'--rate=+4%','--text',t,'--write-media',f'out/{n}_{k}.mp3']);print(n,k,r.returncode,flush=True)
+L={'1':"¡Ay, qué lindo es verlos estrenar ropa nueva!",'2':"Con diseños hermosos, y de muy buena calidad.",'3':"Cárters, Gap, Óshcosh, y Eich an Em.",'4':"¡Y a un precio buenísimo!",'5':"Remeras a veintidós mil novecientos.",'6':"Vestidos a treinta y cuatro mil novecientos.",'7':"Conjuntos a cuarenta y cuatro mil novecientos.",'8':"Para que jueguen, y disfruten tranquilos.",'9':"Total, después va todo al lavarropas.",'10':"Elegí los que más te gusten, y reservalos con diez mil pesos cada uno.",'11':"¡Hoy es el último día!",'12':"Hasta las diez de la noche."}
+RT={'1':('+0%','+6Hz'),'4':('+4%','+8Hz'),'11':('+4%','+8Hz'),'9':('-4%','-3Hz'),'8':('-4%','+0Hz')}
+for n,v in dict(elena='es-AR-ElenaNeural',tomas='es-AR-TomasNeural').items():
+    for k,t in L.items():
+        r,p=RT.get(k,('-1%','+0Hz'))
+        subprocess.run(['edge-tts','--voice',v,f'--rate={r}',f'--pitch={p}','--text',t,'--write-media',f'out/{n}_{k}.mp3'],check=True)
