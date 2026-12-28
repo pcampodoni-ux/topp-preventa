@@ -1541,12 +1541,12 @@ function imgErr(i){var n=+(i.dataset.r||0);if(n>=4){i.style.opacity=0;return;}i.
 <div class="tls"><button class="tl" data-t="3M">3M</button><button class="tl" data-t="12M">12M</button><button class="tl" data-t="18M">18M</button><button class="tl" data-t="24M">24M</button></div>
 <button class="add" disabled>Elegí un talle</button>
 </div></article>
-<article class="card" data-grupo="c" data-marca="carters" data-cat="Sets 2 Piezas" data-edad="Bebés" data-gen="Nene" data-talles="12M|18M|24M" data-code="1X213410" data-nom="Set 2 Piezas Amarillo y Azul (modelo 2)" data-precio="49900">
+<article class="card" data-grupo="c" data-marca="carters" data-cat="Sets 2 Piezas" data-edad="Bebés" data-gen="Nene" data-talles="12M|18M|24M" data-code="1X213410" data-nom="Set 2 Piezas Amarillo y Azul (modelo 2)" data-precio="44900">
 <a class="ph" href="https://www.carters.com/p/x/V_1X213410" target="_blank" rel="noopener"><img loading="lazy" src="https://dw.cartersstorefront.com/dw/image/v2/AAMK_PRD/on/demandware.static/-/Sites-carters_master_catalog/default/dw56e910d6/productimages/1X213410.jpg?sw=600" alt="Set 2 Piezas Amarillo y Azul (modelo 2)" onerror="this.style.opacity=0"></a>
 <div class="bd">
 <span class="tag">Carter's · Sets 2 Piezas · Bebés</span>
 <h3><a class="nm" href="https://www.carters.com/p/x/V_1X213410" target="_blank" rel="noopener">Set 2 Piezas Amarillo y Azul (modelo 2)</a></h3>
-<div class="pr"><b>$49.900</b></div>
+<div class="pr"><b>$44.900</b></div>
 <p class="lb">Talles bebés<button class="ttl" type="button" data-tt>¿Qué talle?</button></p>
 <div class="tls"><button class="tl" data-t="12M">12M</button><button class="tl" data-t="18M">18M</button><button class="tl" data-t="24M">24M</button></div>
 <button class="add" disabled>Elegí un talle</button>
@@ -19373,8 +19373,8 @@ function imgErr(i){var n=+(i.dataset.r||0);if(n>=4){i.style.opacity=0;return;}i.
 /* 01/12 (Patricio): sector Destacados arriba de todo: Set 3 Piezas Corazones 1V259010 + todos los packs de 4 y 5 bodies.
    Son copias (clase dcard, no card) para que los filtros, la búsqueda y los contadores sigan contando cada producto una sola vez. */
 (function(){
-  /* 26/12 (Patricio): al entrar, primero las mejores ofertas de todas las marcas, en este orden; después el resto de los packs de 4 y 5 */
-  var PRIMERO=['1V259010','1V241810','1362341007','1174722021','1V242010','6W622910','1V240710','1178458021','1W118810','1246898008','0579010092','1V386610','1315884004','1179015001','1W116510','1V253610','1352822001','1178997001','1V242110','1V252310','6W628510','1348910002','1W104710','1W118110','1178980001','6V896410','1V717710','1345656002','6W947710','1W119410','3W141410','1W114510'];
+  /* 28/12 (Patricio): destacados nuevos, por calidad y diseño, de todas las marcas, en este orden; después el resto de los packs de 4 y 5 */
+  var PRIMERO=['1V240710','1V928410','1187812011','1W680210','1292957001','1V253610','1V242010','1350659002','6V918510','1W929810','1178458021','1V717710','1X213410','1V406610','1172702011','1W118110','1V603510','1345656002','1286378001','1V242110','1172388001','1174720031','1W116510','2V932310','1W104710','6V907910','1V386610','3V459710','2V396610','1172550051','1246898008','6W628510'];
   var src=[].slice.call(document.querySelectorAll('#grid .card'));
   var top=src.filter(function(c){return PRIMERO.indexOf(c.dataset.code)>-1;}).sort(function(a,b){return PRIMERO.indexOf(a.dataset.code)-PRIMERO.indexOf(b.dataset.code);});
   var packs=src.filter(function(c){return PRIMERO.indexOf(c.dataset.code)<0&&c.dataset.cat==='Packs de Bodies'&&/^Pack [45] Bodies/.test(c.dataset.nom);})
